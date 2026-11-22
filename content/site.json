@@ -69,6 +69,10 @@
         "href": "/advertise"
       },
       {
+        "label": "Tip jar",
+        "href": "https://franciscogost.beehiiv.com/contributions"
+      },
+      {
         "label": "About",
         "href": "/about"
       }
