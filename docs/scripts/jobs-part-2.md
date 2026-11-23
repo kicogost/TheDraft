@@ -40,7 +40,7 @@ Pace notes as usual: [0.5s] is a pause, bold is emphasis.
 
 The best startup jobs often never reach a job board.
 
-This is part 2 of my startup job list: how to find the startups that are about to hire: the Google search that finds roles no job board shows, the companies that just raised, and the ones that just launched.
+This is part 2 of my startup job list, and it's about finding the startups that are about to hire: the Google search that finds roles no job board shows, the companies that just raised, and the ones that just launched.
 
 Comment HIRED and I'll send you all 10 with links, plus the message I'd send to get the interview 👇
 
