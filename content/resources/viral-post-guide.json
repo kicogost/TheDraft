@@ -1,0 +1,38 @@
+{
+  "slug": "viral-post-guide",
+  "template": "story",
+  "title": "The viral post guide.",
+  "description": "How we write LinkedIn posts for B2B founders: the four parts every post needs, five hook templates, and a checklist to run before you hit post.",
+  "kicker": "4 parts · 5 hook templates",
+  "formHeader": "Four parts, five hooks, one checklist.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the guide",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "A great hook can't save a topic nobody cares about, and a great topic dies under a weak first line."
+    },
+    {
+      "type": "p",
+      "text": "I'm a partner at RallyUp, where we've generated over 21.3 million impressions for B2B founders and execs. Every post we ship goes through the same four parts, and this guide walks you through each one."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Where to find topics that have already worked",
+        "Five hook templates, with real examples",
+        "How to write a body people actually finish, and one ask",
+        "Which visual to use for which kind of post",
+        "The checklist we run before anything goes live"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/viral-post-guide?k=458a66096cff75242dcf29d5eee42708",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-viral-post-guide.pdf"
+}

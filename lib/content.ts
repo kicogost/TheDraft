@@ -14,6 +14,9 @@ import growth from "@/content/resources/growth-videos.json";
 import startupJobs from "@/content/resources/startup-jobs.json";
 import linkedinStrategy from "@/content/resources/linkedin-strategy.json";
 import linkedinProfile from "@/content/resources/linkedin-profile.json";
+import contentTerms from "@/content/resources/content-terms.json";
+import viralPostGuide from "@/content/resources/viral-post-guide.json";
+import platformPicker from "@/content/resources/platform-picker.json";
 import site from "@/content/site.json";
 
 export type NavItem = {
@@ -93,7 +96,7 @@ export type Resource = {
 };
 
 /** Newest first, which is the order the nav dropdown reads as a changelog. */
-const RESOURCES: Resource[] = [linkedinStrategy, linkedinProfile, million, growth, startupJobs, storyInterview, first30, teardown, swipe, playbook, dm];
+const RESOURCES: Resource[] = [contentTerms, viralPostGuide, platformPicker, linkedinStrategy, linkedinProfile, million, growth, startupJobs, storyInterview, first30, teardown, swipe, playbook, dm];
 
 /**
  * Live resources only. A retired resource keeps its page and its download

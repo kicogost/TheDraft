@@ -15,8 +15,11 @@ The links are the permanent download links, the same ones the welcome emails use
 | The annotated cold DM | `DM` | `the cold DM that got me the job` | `https://franciscogost.com/api/download/chief-of-staff-dm?k=1fb90e230fb6288e3882d2517b685837` | 20 Nov 2026 (script 6) | Live. Written for job hunters, which fits script 6. Keyword `DM` needs exact match, see below |
 | The AI LinkedIn plan | `STRATEGY` | `the AI LinkedIn plan` | `https://franciscogost.com/api/download/linkedin-strategy?k=6da338d1efcc1a4cf51aae0d8c7eb17d` | 27 Nov 2026 (script 9, video 10) | Live |
 | The 10/10 profile guide | `PROFILE` | `the 10/10 profile guide` | `https://franciscogost.com/api/download/linkedin-profile?k=a9857fb8ef2d8a2ecb5c8817f6e7d678` | 19 Nov 2026 (script 10) | Live |
+| The content glossary | `TERMS` | `the content glossary` | `https://franciscogost.com/api/download/content-terms?k=46a495d9304c6715de7bfc041604b9e9` | Batch 2, script 2 | Live |
+| The viral post guide | `POST` | `the viral post guide` | `https://franciscogost.com/api/download/viral-post-guide?k=458a66096cff75242dcf29d5eee42708` | Batch 2, script 3 | Live. `POST` is a common word, see keyword variants |
+| The platform picker | `PLATFORM` | `the platform picker` | `https://franciscogost.com/api/download/platform-picker?k=caf96608e6c403751b4b59d032535205` | Batch 2, script 4 | Live |
 
-Scripts with no keyword get no launcher: 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov).
+Scripts with no keyword get no launcher: batch 1 scripts 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov), and batch 2 script 5 (intro video, CTA is follow).
 
 ## Standing launchers (from 23 November 2026)
 
@@ -27,6 +30,8 @@ Each freebie gets one launcher, built once, with the trigger set to **Any post o
 Add every variant to the trigger: upper case, title case and lower case (`STORY`, `Story`, `story`). The caption must contain the keyword exactly as you want people to type it.
 
 `DM` is short and appears inside other words and comments ("DM me", "admin"). If ManyChat's match is "contains", it will fire on unrelated comments. Use the exact-match option for it, or swap it for `COLDDM`.
+
+`POST` has the same problem, because people write "great post" all the time. Use exact match for it too, so only a comment that is just the word fires.
 
 ## Planned freebies
 

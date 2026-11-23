@@ -1,0 +1,37 @@
+{
+  "slug": "content-terms",
+  "template": "story",
+  "title": "The content glossary.",
+  "description": "37 content terms in plain English, from hook rate to BOFU, each with what it means and what to do with it.",
+  "kicker": "37 terms · plain English",
+  "formHeader": "37 content terms, explained in a line each.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the glossary",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Content people talk in shorthand: hook rate, MOFU, sends per reach. Most of it is simple once someone explains it."
+    },
+    {
+      "type": "p",
+      "text": "This is every term from my video, in the same order, written the way I'd explain it to a founder on their first week of posting."
+    },
+    {
+      "type": "list",
+      "items": [
+        "All 37 terms, each in a sentence or two",
+        "What each one changes about how you post",
+        "The four numbers worth tracking if you track nothing else",
+        "What Instagram's own boss has said about watch time and sends"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/content-terms?k=46a495d9304c6715de7bfc041604b9e9",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-content-glossary.pdf"
+}

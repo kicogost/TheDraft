@@ -1,0 +1,37 @@
+{
+  "slug": "platform-picker",
+  "template": "story",
+  "title": "The platform picker.",
+  "description": "Which social platform fits your business, worked out in five questions, with what wins on each of nine platforms and what it costs you every week.",
+  "kicker": "9 platforms · 5 questions",
+  "formHeader": "Find your platform in five questions.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the picker",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Most founders try to be everywhere at once and end up getting nothing on any platform."
+    },
+    {
+      "type": "p",
+      "text": "The founders we write for usually win on one platform first, then repurpose to a second. This picker helps you choose the first one."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Five questions that point you to a platform",
+        "All nine platforms side by side: who they suit and what wins",
+        "How much time each one takes a week",
+        "A 90-day plan to run it"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/platform-picker?k=caf96608e6c403751b4b59d032535205",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-platform-picker.pdf"
+}
