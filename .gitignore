@@ -48,3 +48,6 @@ next-env.d.ts
 
 # LinkedIn analytics exports stay local
 lib/AggregateAnalytics_*/
+
+# Private analytics exports
+/data/
