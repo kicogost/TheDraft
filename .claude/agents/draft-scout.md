@@ -18,7 +18,7 @@ Default to the seven days before today. If the person running you names a differ
 
 ## Where to look, and what for
 
-**Slack** (`slack_search_public_and_private`, `slack_read_channel`, `slack_read_thread`). RallyUp's workspace. Look for: money in (invoices paid, new contracts signed), MRR and ARR updates, new clients and churned ones, hires, launches shipped for clients, wins and losses people celebrated or complained about, and anything Francisco himself posted about The Draft or his own LinkedIn. Search terms that work: "paid", "invoice", "MRR", "ARR", "signed", "closed", "launch", "record", "churn", "hired".
+**Slack** (`slack_search_public_and_private`, `slack_read_channel`, `slack_read_thread`). RallyUp's workspace. Look for: money in (invoices paid, new contracts signed), MRR and ARR updates, new clients and churned ones, hires, launches shipped for clients, wins and losses people celebrated or complained about, and anything Francisco himself posted about The Draft or his own LinkedIn. Search terms that work: "paid", "invoice", "MRR", "ARR", "signed", "closed", "launch", "record", "churn", "hired". Also search "Top 5 posts this week": Francisco's tool posts the week's top five there every Friday, ranked by engagement (reactions + comments + reposts + saves, max 2 per person, native posts included). Copy that list exactly into the sheet and treat it as the source for any top-posts claim; your own Ordinal ranking goes beside it, labelled as a different method.
 
 **Gmail** (`search_threads`, `get_thread`). Payment confirmations, signed contracts, sponsor or partnership inquiries, reader replies to The Draft. Read the thread before you quote a number from it.
 

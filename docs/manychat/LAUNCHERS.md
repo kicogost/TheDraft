@@ -7,14 +7,20 @@ The links are the permanent download links, the same ones the welcome emails use
 | Freebie | Keyword (put it in the caption) | `lm_name` (exactly) | `lm_url` | Post date | Status |
 | --- | --- | --- | --- | --- | --- |
 | The story interview | `STORY` | `the story interview` | `https://franciscogost.com/api/download/story-interview?k=93a9770ebfec8032730efe9ea3c66929` | [Francisco to set] | Live |
-| The viral LinkedIn launch playbook | `LAUNCH` | `the viral LinkedIn launch playbook` | `https://franciscogost.com/api/download/launch-playbook?k=e015b875380e9417d3611e88d6bf1e4a` | Next week (script 5, X launches) | Live |
-| The $1M ARR channel map | `MILLION` | `the $1M ARR channel map` | `https://franciscogost.com/api/download/million-arr-channels?k=0545a34093f762f6644315e5eeb6e22a` | Next week (script 2) | Live |
-| The growth video list | `GROWTH` | `the growth video list` | `https://franciscogost.com/api/download/growth-videos?k=7a9913a346506700097104670e755fc0` | Next week (script 1) | Live |
+| The viral LinkedIn launch playbook | `LAUNCH` | `the viral LinkedIn launch playbook` | `https://franciscogost.com/api/download/launch-playbook?k=e015b875380e9417d3611e88d6bf1e4a` | 25 Nov 2026 (script 5, X launches) | Live |
+| The $1M ARR channel map | `MILLION` | `the $1M ARR channel map` | `https://franciscogost.com/api/download/million-arr-channels?k=0545a34093f762f6644315e5eeb6e22a` | 24 Nov 2026 (script 2) | Live |
+| The growth video list | `GROWTH` | `the growth video list` | `https://franciscogost.com/api/download/growth-videos?k=7a9913a346506700097104670e755fc0` | 16 Nov 2026 (script 1) | Live |
 | The startup job list | `JOBS` | `the startup job list` | `https://franciscogost.com/api/download/startup-jobs?k=372c11daed000b77cce7be603514a7f2` | Next week (script 4) | Live |
 | The executive swipe file | `SWIPE` | `the executive swipe file` | `https://franciscogost.com/api/download/executive-swipe-file?k=920aca595f7e9d770bd3016c2c50c68d` | [Francisco to set] | Live |
-| The annotated cold DM | `DM` | `the cold DM that got me the job` | `https://franciscogost.com/api/download/chief-of-staff-dm?k=1fb90e230fb6288e3882d2517b685837` | Next week (script 6) | Live. Written for job hunters, which fits script 6 |
-| The AI LinkedIn plan | `STRATEGY` | `the AI LinkedIn plan` | `https://franciscogost.com/api/download/linkedin-strategy?k=6da338d1efcc1a4cf51aae0d8c7eb17d` | Script 9 | Live |
-| The 10/10 profile guide | `PROFILE` | `the 10/10 profile guide` | `https://franciscogost.com/api/download/linkedin-profile?k=a9857fb8ef2d8a2ecb5c8817f6e7d678` | Script 10 | Live |
+| The annotated cold DM | `DM` | `the cold DM that got me the job` | `https://franciscogost.com/api/download/chief-of-staff-dm?k=1fb90e230fb6288e3882d2517b685837` | 20 Nov 2026 (script 6) | Live. Written for job hunters, which fits script 6. Keyword `DM` needs exact match, see below |
+| The AI LinkedIn plan | `STRATEGY` | `the AI LinkedIn plan` | `https://franciscogost.com/api/download/linkedin-strategy?k=6da338d1efcc1a4cf51aae0d8c7eb17d` | 27 Nov 2026 (script 9, video 10) | Live |
+| The 10/10 profile guide | `PROFILE` | `the 10/10 profile guide` | `https://franciscogost.com/api/download/linkedin-profile?k=a9857fb8ef2d8a2ecb5c8817f6e7d678` | 19 Nov 2026 (script 10) | Live |
+
+Scripts with no keyword get no launcher: 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov).
+
+## Standing launchers (from 23 November 2026)
+
+Each freebie gets one launcher, built once, with the trigger set to **Any post or reel** instead of one post. It then fires whenever anyone comments its keyword on any post, now or later, so nobody has to set ManyChat up per video. Only a brand-new keyword needs a new launcher. Keep exact match on `DM`.
 
 ## Keyword variants
 

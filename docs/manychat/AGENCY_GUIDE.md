@@ -68,5 +68,6 @@ Do this for every new launcher, before or right after the post goes up.
 | Person not in beehiiv after giving an email | beehiiv connection problem in the master | Do not touch the master. Screenshot and send to Francisco |
 | Person says they never got asked for their email | They gave it on an earlier freebie. ManyChat only asks once | Nothing to fix, they still get the link and are already subscribed |
 | Comment fires on unrelated comments | Keyword too short or too common | Use exact match, or ask Francisco for a longer keyword |
+| Duplicate opens with only one step, or looks incomplete | The template had unpublished changes, so the copy took the last live version | Open the template, Set Live, then duplicate again. The template stays live but only fires on `STORY` on an old post, so leave it as it is |
 
 Anything not in this table: screenshot it and send it to Francisco. Do not experiment in the master.
