@@ -6,15 +6,15 @@ Pace notes as usual: [0.5s] is a pause, bold is emphasis.
 
 **Format:** talking head, same setup as part 1. Put the site name on screen as text for each one, plus "Part 2" on the first frame.
 
-**Text hook (first frame):** Startup jobs most people never see
+**Text hook (first frame):** 10 more places to find startup jobs that are better than LinkedIn
 
-**Visual:** open on a screen recording of the Google search being typed, results loading. Cut to Francisco on "Most startups".
+**Visual:** talking head. When you get to one, show a screen recording of the Google search being typed and the results loading.
 
 ## Script
 
-0:00 Type this into Google [0.3s] and you'll find startup jobs **most people never see**.
+0:00 Here are 10 more places to find startup jobs [0.3s] that are **better than LinkedIn**.
 
-0:04 Most startups post their jobs on Ashby, Lever or Greenhouse, [0.3s] so search "site:jobs.ashbyhq.com" plus the role you want, and you get roles that **never make it** to a job board. [0.5s] Here are 9 more places like that.
+0:04 One is a Google trick. [0.5s] Most startups post their jobs on Ashby, Lever or Greenhouse, so search "site:jobs.ashbyhq.com" plus the role you want, and you'll find jobs that **never make it** to a job board.
 
 0:14 Two is Top Startups. It shows you which startups just raised money, [0.5s] and money in usually means **hiring next**.
 
@@ -38,7 +38,7 @@ Pace notes as usual: [0.5s] is a pause, bold is emphasis.
 
 ## Caption
 
-The best startup jobs often never reach a job board.
+10 more places to find startup jobs that are better than LinkedIn.
 
 This is part 2 of my startup job list, and it's about finding the startups that are about to hire: the Google search that finds roles no job board shows, the companies that just raised, and the ones that just launched.
 
@@ -52,4 +52,4 @@ New keyword, so it needs one new standing launcher: keyword `HIRED`, `lm_name` "
 
 ## Fact check, 23 November 2026
 
-Every site was checked live, and none is in part 1. The hook no longer leans on part 1: most viewers are non-followers who never saw it, so the reel has to stand on its own.
+Every site was checked live, and none is in part 1. Hook chosen by Francisco on 23 November 2026.
