@@ -1,0 +1,42 @@
+{
+  "slug": "venture-studios",
+  "template": "story",
+  "title": "The venture studio list.",
+  "description": "Ten venture studios that will co-found a company with you and put in the first money, even without a co-founder, with what each one wants and where to apply.",
+  "kicker": "10 studios · how to apply to each",
+  "formHeader": "Ten studios, and how to get into each.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the list",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "You don't need a co-founder, or even an idea, to start a company with real money behind it."
+    },
+    {
+      "type": "p",
+      "text": "Venture studios build companies alongside you: some hand you one of their ideas, some pay you a salary while you build it. These are ten of them, from Andrew Ng's AI Fund to the studio behind Hims & Hers."
+    },
+    {
+      "type": "list",
+      "items": [
+        "All ten studios, with what each one actually offers",
+        "Who each one is looking for, and where you'd have to live",
+        "The page to apply on, and what the application asks",
+        "The free tool with over a million startup ideas",
+        "The equity trade-off nobody mentions up front"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "I checked every fact and every link on 23 November 2026."
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/venture-studios?k=c859875c6e8e90f4f311344900239d93",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-venture-studio-list.pdf"
+}

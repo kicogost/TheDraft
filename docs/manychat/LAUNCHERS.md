@@ -18,6 +18,7 @@ The links are the permanent download links, the same ones the welcome emails use
 | The content glossary | `TERMS` | `the content glossary` | `https://franciscogost.com/api/download/content-terms?k=46a495d9304c6715de7bfc041604b9e9` | Batch 2, script 2 | Live |
 | The viral post guide | `POST` | `the viral post guide` | `https://franciscogost.com/api/download/viral-post-guide?k=458a66096cff75242dcf29d5eee42708` | Batch 2, script 3 | Live. `POST` is a common word, see keyword variants |
 | The platform picker | `PLATFORM` | `the platform picker` | `https://franciscogost.com/api/download/platform-picker?k=caf96608e6c403751b4b59d032535205` | Batch 2, script 4 | Live |
+| The venture studio list | `STUDIO` | `the venture studio list` | `https://franciscogost.com/api/download/venture-studios?k=c859875c6e8e90f4f311344900239d93` | Batch 2, script 1 | Live. Script facts corrected, see `docs/scripts/batch-2-fixes.md` |
 
 Scripts with no keyword get no launcher: batch 1 scripts 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov), and batch 2 script 5 (intro video, CTA is follow).
 
