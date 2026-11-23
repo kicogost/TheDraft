@@ -1,0 +1,37 @@
+{
+  "slug": "startup-jobs-2",
+  "template": "story",
+  "title": "The startup job list, part 2.",
+  "description": "Ten more places to find startup jobs, including the Google search that finds roles no job board shows you, and the message to send once you find one.",
+  "kicker": "Part 2 · 10 more places",
+  "formHeader": "Ten more places to find startup jobs.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me part 2",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Part 1 was the big boards. Part 2 is how to find the startups that are about to hire, before the job is posted."
+    },
+    {
+      "type": "p",
+      "text": "I got my startup job with one cold message and no application. These are the places I'd use to find who to message: the companies that just raised, just launched, or post their roles where job boards never look."
+    },
+    {
+      "type": "list",
+      "items": [
+        "The Google search that finds roles on Ashby, Lever and Greenhouse",
+        "Three ways to spot companies that just raised or launched",
+        "Remote, climate, high-impact and Europe-only boards",
+        "The message to send, with a fill-in template"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/startup-jobs-2?k=9a089e2c1aa2d470974d2ee8d7d85c5b",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-startup-job-list-part-2.pdf"
+}
