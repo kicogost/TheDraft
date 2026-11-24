@@ -20,6 +20,7 @@ The links are the permanent download links, the same ones the welcome emails use
 | The platform picker | `PLATFORM` | `the platform picker` | `https://franciscogost.com/api/download/platform-picker?k=caf96608e6c403751b4b59d032535205` | Batch 2, script 4 | Live |
 | The venture studio list | `STUDIO` | `the venture studio list` | `https://franciscogost.com/api/download/venture-studios?k=c859875c6e8e90f4f311344900239d93` | Batch 2, script 1 | Live. Script facts corrected, see `docs/scripts/batch-2-fixes.md` |
 | The startup job list, part 2 | `HIRED` | `the startup job list, part 2` | `https://franciscogost.com/api/download/startup-jobs-2?k=9a089e2c1aa2d470974d2ee8d7d85c5b` | Part 2 of the 21 Nov jobs reel | Live. Not `JOBS`: that keyword already sends part 1 on any post |
+| The founder LinkedIn OS (free Claude Code repo) | `REPO` | `the founder LinkedIn OS` | `https://github.com/francisco676/founder-linkedin-os` | GitHub series, reel 2 | Live. A public GitHub link, not a signed PDF |
 
 Scripts with no keyword get no launcher: batch 1 scripts 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov), and batch 2 script 5 (intro video, CTA is follow).
 
