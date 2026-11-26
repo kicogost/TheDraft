@@ -46,8 +46,14 @@ export default async function Page() {
 
         <p className="label mt-16">{copy.placementsLabel}</p>
         <ul className="mt-6 grid gap-4 sm:grid-cols-2">
-          {copy.placements.map((placement) => (
-            <li key={placement.name} className="border-2 border-ink bg-paper p-6">
+          {copy.placements.map((placement, index, all) => (
+            <li
+              key={placement.name}
+              // An odd last card spans the full row instead of sitting alone.
+              className={`border-2 border-ink bg-paper p-6 ${
+                all.length % 2 === 1 && index === all.length - 1 ? "sm:col-span-2" : ""
+              }`}
+            >
               <h2 className="font-display text-2xl uppercase leading-tight">{placement.name}</h2>
               <p className="mt-3 text-ink-soft">{placement.text}</p>
             </li>
