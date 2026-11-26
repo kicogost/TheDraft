@@ -232,7 +232,7 @@
 
 /* ---------------------------------------------------------------------------
    Homepage intro: the logo's envelope opens and a welcome letter rises out.
-   4s end to end, once per session (see components/EnvelopeIntro.tsx).
+   3.6s end to end, once per session (see components/EnvelopeIntro.tsx).
    The inline script sets data-intro-seen before paint for repeat visits and
    reduced motion, so the overlay never flashes for them.
 --------------------------------------------------------------------------- */
@@ -249,7 +249,7 @@
     place-items: center;
     background: var(--color-accent);
     cursor: pointer;
-    animation: intro-leave 0.6s ease-in 3.4s forwards;
+    animation: intro-leave 0.55s ease-in 3.05s forwards;
   }
 
   .intro-envelope {
@@ -257,7 +257,7 @@
     width: min(80vw, 420px);
     aspect-ratio: 470 / 331;
     perspective: 900px;
-    animation: intro-drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+    animation: intro-drop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
   }
 
   .intro-back {
@@ -279,7 +279,7 @@
     text-align: center;
     background: var(--color-paper);
     border: 2px solid var(--color-ink);
-    animation: intro-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 1.45s both;
+    animation: intro-rise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 1.15s both;
   }
 
   .intro-front,
@@ -306,7 +306,7 @@
     z-index: 4;
     transform-origin: top center;
     fill: var(--color-paper-dim);
-    animation: intro-flap 0.7s ease-in-out 0.65s both;
+    animation: intro-flap 0.6s ease-in-out 0.5s both;
   }
 
   .intro-skip {

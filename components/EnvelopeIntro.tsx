@@ -10,7 +10,7 @@ type EnvelopeIntroProps = {
 };
 
 const KEY = "draft-intro-seen";
-const LENGTH_MS = 4000;
+const LENGTH_MS = 3600;
 
 /**
  * The homepage opening: the logo's envelope opens, a letter rises out of it
