@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 export type IssueCard = {
   url: string;
@@ -18,6 +18,8 @@ type IssueGridProps = {
   surpriseLabel: string;
   noResults: string;
   stamp: string;
+  shufflingLabel: string;
+  pickedLabel: string;
 };
 
 /**
@@ -34,10 +36,17 @@ export function IssueGrid({
   surpriseLabel,
   noResults,
   stamp,
+  shufflingLabel,
+  pickedLabel,
 }: IssueGridProps) {
   const [query, setQuery] = useState("");
-  const [flash, setFlash] = useState<string | null>(null);
+  const [hop, setHop] = useState<string | null>(null);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [spinning, setSpinning] = useState(false);
   const cards = useRef(new Map<string, HTMLAnchorElement>());
+  const timers = useRef<number[]>([]);
+
+  useEffect(() => () => timers.current.forEach((t) => window.clearTimeout(t)), []);
 
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -48,17 +57,54 @@ export function IssueGrid({
   }, [issues, query]);
 
   function surprise() {
+    if (spinning) return;
     const pool = shown.length ? shown : issues;
     if (!pool.length) return;
-    const pick = pool[Math.floor(Math.random() * pool.length)];
-    if (!shown.includes(pick)) setQuery("");
-    setFlash(null);
-    requestAnimationFrame(() => {
-      const el = cards.current.get(pick.url);
-      el?.scrollIntoView({ behavior: "smooth", block: "center" });
-      el?.focus({ preventScroll: true });
-      setFlash(pick.url);
+    if (!shown.length) setQuery("");
+    timers.current.forEach((t) => window.clearTimeout(t));
+    timers.current = [];
+    setPicked(null);
+
+    // A roulette: the highlight hops between random cards, slowing down,
+    // and stops on the pick. Reduced motion skips straight to the pick.
+    const quiet = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const hops: string[] = [];
+    if (!quiet && pool.length > 1) {
+      for (let i = 0; i < 9; i++) {
+        let next = pool[Math.floor(Math.random() * pool.length)].url;
+        while (next === hops[hops.length - 1]) next = pool[Math.floor(Math.random() * pool.length)].url;
+        hops.push(next);
+      }
+    }
+    const last = hops[hops.length - 1];
+    const choices = pool.length > 1 ? pool.filter((issue) => issue.url !== last) : pool;
+    const pick = choices[Math.floor(Math.random() * choices.length)].url;
+
+    setSpinning(true);
+    let at = 0;
+    hops.forEach((url, i) => {
+      at += 70 + i * 22;
+      timers.current.push(window.setTimeout(() => setHop(url), at));
     });
+    timers.current.push(
+      window.setTimeout(() => {
+        setHop(null);
+        setPicked(pick);
+        setSpinning(false);
+        const el = cards.current.get(pick);
+        el?.scrollIntoView({ behavior: quiet ? "auto" : "smooth", block: "center" });
+        el?.focus({ preventScroll: true });
+        // Some browsers skip smooth scrolling. If the card is still off screen, jump.
+        timers.current.push(
+          window.setTimeout(() => {
+            const box = el?.getBoundingClientRect();
+            if (box && (box.bottom < 0 || box.top > window.innerHeight)) {
+              el?.scrollIntoView({ behavior: "auto", block: "center" });
+            }
+          }, 900),
+        );
+      }, at + 160),
+    );
   }
 
   return (
@@ -79,7 +125,7 @@ export function IssueGrid({
           onClick={surprise}
           className="border-2 border-ink bg-accent px-5 py-3 font-mono text-sm uppercase tracking-[0.15em] text-paper shadow-[4px_4px_0_0_var(--color-ink)] transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--color-ink)] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none"
         >
-          {surpriseLabel} 🎲
+          {spinning ? `${shufflingLabel}…` : surpriseLabel} 🎲
         </button>
       </div>
 
@@ -93,9 +139,8 @@ export function IssueGrid({
                   if (el) cards.current.set(issue.url, el);
                   else cards.current.delete(issue.url);
                 }}
-                onAnimationEnd={() => setFlash(null)}
                 className={`group relative flex h-full flex-col border-2 border-ink bg-paper transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--color-accent)] ${
-                  flash === issue.url ? "shuffle-flash" : ""
+                  picked === issue.url ? "card-picked" : hop === issue.url ? "card-hop" : ""
                 }`}
               >
                 <span
@@ -113,7 +158,7 @@ export function IssueGrid({
                   </span>
                   {issue.subtitle ? <span className="text-ink-soft">{issue.subtitle}</span> : null}
                   <span className="label mt-auto pt-2 text-accent-deep">
-                    {readLabel}{" "}
+                    {picked === issue.url ? pickedLabel : readLabel}{" "}
                     <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-1">
                       &rarr;
                     </span>

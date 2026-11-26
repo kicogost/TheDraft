@@ -34,7 +34,7 @@ export function CountUp({ value }: { value: number }) {
       if (introPlaying) {
         // Drop to zero while still covered, so the count starts as the page appears.
         setShown(0);
-        wait = window.setTimeout(run, 2300);
+        wait = window.setTimeout(run, 3500);
       }
       else run();
     });

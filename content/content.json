@@ -10,5 +10,7 @@
   "searchPlaceholder": "Try \"launch\" or \"LinkedIn\"",
   "surpriseLabel": "Surprise me",
   "noResults": "Nothing matches that yet. Try another word.",
-  "stamp": "Issue"
+  "stamp": "Issue",
+  "shufflingLabel": "Shuffling",
+  "pickedLabel": "Read this one"
 }

@@ -232,7 +232,7 @@
 
 /* ---------------------------------------------------------------------------
    Homepage intro: the logo's envelope opens and a welcome letter rises out.
-   2.7s end to end, once per session (see components/EnvelopeIntro.tsx).
+   4s end to end, once per session (see components/EnvelopeIntro.tsx).
    The inline script sets data-intro-seen before paint for repeat visits and
    reduced motion, so the overlay never flashes for them.
 --------------------------------------------------------------------------- */
@@ -249,7 +249,7 @@
     place-items: center;
     background: var(--color-accent);
     cursor: pointer;
-    animation: intro-leave 0.5s ease-in 2.2s forwards;
+    animation: intro-leave 0.6s ease-in 3.4s forwards;
   }
 
   .intro-envelope {
@@ -257,7 +257,7 @@
     width: min(80vw, 420px);
     aspect-ratio: 470 / 331;
     perspective: 900px;
-    animation: intro-drop 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+    animation: intro-drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
   }
 
   .intro-back {
@@ -279,7 +279,7 @@
     text-align: center;
     background: var(--color-paper);
     border: 2px solid var(--color-ink);
-    animation: intro-rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.95s both;
+    animation: intro-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 1.45s both;
   }
 
   .intro-front,
@@ -306,7 +306,7 @@
     z-index: 4;
     transform-origin: top center;
     fill: var(--color-paper-dim);
-    animation: intro-flap 0.5s ease-in-out 0.4s both;
+    animation: intro-flap 0.7s ease-in-out 0.65s both;
   }
 
   .intro-skip {
@@ -374,18 +374,28 @@
     opacity: 1;
   }
 
-  .shuffle-flash {
-    animation: shuffle-flash 0.9s ease-out;
+  /* "Surprise me": the highlight hops between cards, then lands on one. */
+  .card-hop {
+    transform: translate(-3px, -3px);
+    box-shadow: 6px 6px 0 0 var(--color-ink);
+    background: var(--color-paper-dim);
   }
 
-  @keyframes shuffle-flash {
+  .card-picked {
+    animation: card-picked 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+    box-shadow: 8px 8px 0 0 var(--color-accent);
+    background: var(--color-paper-dim);
+  }
+
+  @keyframes card-picked {
     0% {
-      box-shadow: 0 0 0 0 var(--color-accent);
-      transform: translate(-2px, -2px);
+      transform: scale(0.96) rotate(-1deg);
+    }
+    40% {
+      transform: scale(1.04) rotate(1deg);
     }
     100% {
-      box-shadow: 10px 10px 0 0 transparent;
-      transform: none;
+      transform: translate(-3px, -3px);
     }
   }
 }

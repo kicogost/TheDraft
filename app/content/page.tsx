@@ -54,6 +54,8 @@ export default async function Page() {
           surpriseLabel={copy.surpriseLabel}
           noResults={copy.noResults}
           stamp={copy.stamp}
+          shufflingLabel={copy.shufflingLabel}
+          pickedLabel={copy.pickedLabel}
         />
       ) : (
         <p className="mt-14 max-w-xl border-2 border-ink bg-paper p-6 text-ink">{copy.emptyText}</p>
