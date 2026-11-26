@@ -1,45 +1,103 @@
 {
-  "title": "Advertise.",
-  "lead": "Put your brand in front of {count} B2B founders, execs and investors at Airwallex, PandaDoc, Lightbank & many other incredible companies.",
-  "statsLabel": "The numbers",
-  "stats": [
+  "kicker": "The Draft · Media kit",
+  "title": "Put your product where founders already look.",
+  "intro": "I write The Draft every Tuesday and post on LinkedIn and Instagram most days. The people reading are founders, operators and investors at Airwallex, PandaDoc, Ramp, Beehiiv and many other high growth startups.",
+  "byline": "By Francisco Gost",
+  "channelsLabel": "Three channels",
+  "channels": [
     {
-      "value": "21.3M+",
-      "label": "Impressions generated for B2B founders, execs & investors"
+      "kicker": "Newsletter · every Tuesday",
+      "name": "The Draft",
+      "big": "{count}",
+      "bigFallback": "100+",
+      "bigLabel": "Subscribers",
+      "stats": [
+        {
+          "value": "59%",
+          "label": "Open rate, last 3 months"
+        },
+        {
+          "value": "13.5%",
+          "label": "Click rate, last 3 months"
+        }
+      ],
+      "slot": "Main sponsor",
+      "slotText": "The only sponsor in that issue, placed near the top and written by me.",
+      "price": "$500",
+      "per": "per issue"
     },
     {
-      "value": "59%",
-      "label": "Newsletter open rate, last 3 months"
+      "kicker": "LinkedIn · founders and execs",
+      "name": "LinkedIn",
+      "big": "3,250+",
+      "bigLabel": "Followers",
+      "stats": [
+        {
+          "value": "21.3M+",
+          "label": "Impressions for the founders and execs we write for"
+        },
+        {
+          "value": "146K+",
+          "label": "My own impressions, last 12 months"
+        }
+      ],
+      "slot": "Dedicated post",
+      "slotText": "A whole post about your product, the way I'd explain it to a founder over coffee.",
+      "price": "$500",
+      "per": "per post"
     },
     {
-      "value": "13.5%",
-      "label": "Newsletter click rate, last 3 months"
-    },
-    {
-      "value": "3,250+",
-      "label": "LinkedIn followers"
+      "kicker": "Instagram · reels",
+      "name": "Instagram",
+      "big": "14K+",
+      "bigLabel": "Views in my first week of reels",
+      "stats": [
+        {
+          "value": "6,946",
+          "label": "Views on my best reel so far"
+        },
+        {
+          "value": "413",
+          "label": "Saves on that one reel"
+        }
+      ],
+      "slot": "Reel mention",
+      "slotText": "Your product shown inside one of my reels, with your link in the caption.",
+      "price": "$1,500",
+      "per": "per reel"
     }
   ],
-  "placementsLabel": "Ways to work together",
-  "placements": [
+  "bundle": {
+    "kicker": "The full stack",
+    "title": "All three, in the same week",
+    "text": "Send me one brief and your launch shows up in the newsletter, on LinkedIn and in a reel, all in the same week.",
+    "price": "$2,000",
+    "save": "save $500"
+  },
+  "stepsLabel": "How it works",
+  "steps": [
     {
-      "name": "Sponsor The Draft",
-      "text": "One sponsor per issue, placed near the top and written in my voice. Goes out every Tuesday."
+      "title": "Pick a slot",
+      "text": "Email me and I'll send the next open dates."
     },
     {
-      "name": "A LinkedIn post",
-      "text": "A dedicated post on my LinkedIn about a product I would actually use, written for B2B founders and execs."
+      "title": "I write it",
+      "text": "In my own voice, with the reason I'd use it. You see it before it goes out."
     },
     {
-      "name": "An Instagram reel",
-      "text": "A mention in one of my Instagram reels, to a fast-growing audience of founders, operators and people breaking into startups."
+      "title": "It goes live",
+      "text": "Tuesday for the newsletter, any weekday for LinkedIn and Instagram."
+    },
+    {
+      "title": "You get the numbers",
+      "text": "Opens, clicks, impressions and views, seven days after."
     }
   ],
   "logosLabel": "Brands I've worked with",
-  "ratesNote": "Early sponsor rates while the list grows. Email me and I'll send current numbers and open dates.",
+  "closingTitle": "One sponsor per issue, booked in the order you ask.",
+  "closingText": "I say no to products I wouldn't tell a friend about, so the yes means something.",
   "cta": {
     "label": "Email me about sponsoring",
     "href": "mailto:fgostscagliarini@gmail.com?subject=Sponsoring%20The%20Draft"
-  },
-  "leadNoCount": "Put your brand in front of B2B founders, execs and investors at Airwallex, PandaDoc, Lightbank & many other incredible companies."
+  }
 }
