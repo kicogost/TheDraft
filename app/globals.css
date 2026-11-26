@@ -232,7 +232,7 @@
 
 /* ---------------------------------------------------------------------------
    Homepage intro: the logo's envelope opens and a welcome letter rises out.
-   3.6s end to end, once per session (see components/EnvelopeIntro.tsx).
+   3.3s end to end, once per session (see components/EnvelopeIntro.tsx).
    The inline script sets data-intro-seen before paint for repeat visits and
    reduced motion, so the overlay never flashes for them.
 --------------------------------------------------------------------------- */
@@ -249,7 +249,7 @@
     place-items: center;
     background: var(--color-accent);
     cursor: pointer;
-    animation: intro-leave 0.55s ease-in 3.05s forwards;
+    animation: intro-leave 0.55s ease-in 2.75s forwards;
   }
 
   .intro-envelope {

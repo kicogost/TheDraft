@@ -32,7 +32,7 @@ export function CountUp({ value }: { value: number }) {
         // anything that never animates (a crawler, a link preview) keeps it.
         frame = requestAnimationFrame(tick);
       };
-      if (introPlaying) wait = window.setTimeout(run, 3100);
+      if (introPlaying) wait = window.setTimeout(run, 2800);
       else run();
     });
     observer.observe(el);
