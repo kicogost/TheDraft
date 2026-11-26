@@ -11,14 +11,69 @@
     "readersLine": "Read by founders and teams at"
   },
   "logos": [
-    { "name": "Airwallex", "icon": "/images/icons/airwallex.png", "src": "/images/wordmarks/airwallex.svg", "width": 175, "height": 24 },
-    { "name": "Lightbank", "icon": "/images/icons/lightbank.png", "src": "/images/wordmarks/lightbank.png", "width": 97, "height": 40 },
-    { "name": "RallyUp", "icon": "/images/icons/rallyup.svg", "src": "/images/wordmarks/rallyup.png", "width": 160, "height": 30 },
-    { "name": "Letter AI", "icon": "/images/icons/letterai-tile.png", "src": "/images/wordmarks/letterai.svg", "width": 101, "height": 28 },
-    { "name": "LetsGo", "icon": "/images/icons/letsgo.png", "src": "/images/wordmarks/letsgo.png", "width": 129, "height": 30 },
-    { "name": "Anchor Browser", "icon": "/images/icons/anchorbrowser.png", "src": "/images/wordmarks/anchorbrowser.svg", "width": 125, "height": 28 },
-    { "name": "Andel", "icon": "/images/icons/andel.png", "src": "/images/wordmarks/andel.svg", "width": 122, "height": 26 },
-    { "name": "Walnut", "icon": "/images/icons/walnut.png", "src": "/images/wordmarks/walnut.svg", "width": 150, "height": 26 }
+    {
+      "name": "Airwallex",
+      "icon": "/images/icons/airwallex.png",
+      "src": "/images/wordmarks/airwallex.svg",
+      "width": 175,
+      "height": 24
+    },
+    {
+      "name": "Lightbank",
+      "icon": "/images/icons/lightbank.png",
+      "src": "/images/wordmarks/lightbank.png",
+      "width": 97,
+      "height": 40
+    },
+    {
+      "name": "RallyUp",
+      "icon": "/images/icons/rallyup.svg",
+      "src": "/images/wordmarks/rallyup.png",
+      "width": 160,
+      "height": 30
+    },
+    {
+      "name": "Letter AI",
+      "icon": "/images/icons/letterai-tile.png",
+      "src": "/images/wordmarks/letterai.svg",
+      "width": 101,
+      "height": 28
+    },
+    {
+      "name": "LetsGo",
+      "icon": "/images/icons/letsgo.png",
+      "src": "/images/wordmarks/letsgo.png",
+      "width": 129,
+      "height": 30
+    },
+    {
+      "name": "Anchor Browser",
+      "icon": "/images/icons/anchorbrowser.png",
+      "src": "/images/wordmarks/anchorbrowser.svg",
+      "width": 125,
+      "height": 28
+    },
+    {
+      "name": "Andel",
+      "icon": "/images/icons/andel.png",
+      "src": "/images/wordmarks/andel.svg",
+      "width": 122,
+      "height": 26
+    },
+    {
+      "name": "Walnut",
+      "icon": "/images/icons/walnut.png",
+      "src": "/images/wordmarks/walnut.svg",
+      "width": 150,
+      "height": 26
+    }
   ],
-  "readersLineNoCount": "Read by founders and teams at"
+  "readersLineNoCount": "Read by founders and teams at",
+  "intro": {
+    "kicker": "You've got mail",
+    "title": "Welcome to The Draft.",
+    "sub": "How top 1% startups crush organic marketing.",
+    "skip": "Skip"
+  },
+  "latestLabel": "Latest issue"
 }

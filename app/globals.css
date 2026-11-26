@@ -229,3 +229,173 @@
     }
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Homepage intro: the logo's envelope opens and a welcome letter rises out.
+   4s end to end, once per session (see components/EnvelopeIntro.tsx).
+   The inline script sets data-intro-seen before paint for repeat visits and
+   reduced motion, so the overlay never flashes for them.
+--------------------------------------------------------------------------- */
+@layer components {
+  html[data-intro-seen] .intro {
+    display: none;
+  }
+
+  .intro {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    background: var(--color-accent);
+    cursor: pointer;
+    animation: intro-leave 0.6s ease-in 3.4s forwards;
+  }
+
+  .intro-envelope {
+    position: relative;
+    width: min(80vw, 420px);
+    aspect-ratio: 470 / 331;
+    perspective: 900px;
+    animation: intro-drop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+
+  .intro-back {
+    position: absolute;
+    inset: 0;
+    background: var(--color-paper-dim);
+    border: 2px solid var(--color-ink);
+    box-shadow: 8px 8px 0 0 var(--color-ink);
+  }
+
+  .intro-letter {
+    position: absolute;
+    left: 7%;
+    right: 7%;
+    top: 6%;
+    height: 88%;
+    z-index: 2;
+    padding: 6% 7%;
+    text-align: center;
+    background: var(--color-paper);
+    border: 2px solid var(--color-ink);
+    animation: intro-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 1.45s both;
+  }
+
+  .intro-front,
+  .intro-flap {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    fill: var(--color-paper);
+    stroke: var(--color-ink);
+    stroke-width: 4;
+    vector-effect: non-scaling-stroke;
+    overflow: visible;
+  }
+
+  .intro-front {
+    top: 0;
+    height: 100%;
+    z-index: 3;
+  }
+
+  .intro-flap {
+    top: 0;
+    height: 56.5%;
+    z-index: 4;
+    transform-origin: top center;
+    fill: var(--color-paper-dim);
+    animation: intro-flap 0.7s ease-in-out 0.65s both;
+  }
+
+  .intro-skip {
+    position: absolute;
+    bottom: 28px;
+    color: var(--color-paper);
+    opacity: 0.8;
+  }
+
+  @keyframes intro-drop {
+    from {
+      opacity: 0;
+      transform: translateY(-24px) scale(0.92);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes intro-flap {
+    0% {
+      transform: rotateX(0deg);
+      z-index: 4;
+    }
+    50% {
+      z-index: 4;
+    }
+    51% {
+      z-index: 1;
+    }
+    100% {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+  }
+
+  @keyframes intro-rise {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(-58%);
+    }
+  }
+
+  @keyframes intro-leave {
+    to {
+      opacity: 0;
+      transform: translateY(-4%);
+      visibility: hidden;
+    }
+  }
+
+  /* Postmark on content cards: rotates in on hover. */
+  .postmark {
+    transform: rotate(-12deg) scale(0.9);
+    opacity: 0.55;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .group:hover .postmark,
+  .group:focus-visible .postmark {
+    transform: rotate(6deg) scale(1.05);
+    opacity: 1;
+  }
+
+  /* "Surprise me": the highlight hops between cards, then lands on one. */
+  .card-hop {
+    transform: translate(-3px, -3px);
+    box-shadow: 6px 6px 0 0 var(--color-ink);
+    background: var(--color-paper-dim);
+  }
+
+  .card-picked {
+    animation: card-picked 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+    box-shadow: 8px 8px 0 0 var(--color-accent);
+    background: var(--color-paper-dim);
+  }
+
+  @keyframes card-picked {
+    0% {
+      transform: scale(0.96) rotate(-1deg);
+    }
+    40% {
+      transform: scale(1.04) rotate(1deg);
+    }
+    100% {
+      transform: translate(-3px, -3px);
+    }
+  }
+}
