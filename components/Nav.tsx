@@ -17,11 +17,9 @@ export function Nav({ name, links, cta }: NavProps) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
-  // The homepage is the signup page: no Subscribe button pointing at itself,
-  // and no Advertise link pulling readers away before they sign up.
-  // Both stay in the footer.
+  // The homepage is the signup page, so no Subscribe button pointing at itself.
   const onHome = pathname === "/";
-  const shownLinks = onHome ? links.filter((link) => link.href !== "/advertise") : links;
+  const shownLinks = links;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
