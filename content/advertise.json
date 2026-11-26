@@ -1,7 +1,12 @@
 {
-  "kicker": "The Draft · Media kit",
-  "title": "Put your product where founders already look.",
-  "intro": "I write The Draft every Tuesday and post on LinkedIn and Instagram most days. The people reading are founders, operators and investors at Airwallex, PandaDoc, Ramp, Beehiiv and many other high growth startups.",
+  "opening": {
+    "kicker": "Open for business",
+    "title": "Media kit",
+    "skip": "Skip"
+  },
+  "kicker": "Media kit",
+  "title": "Get your product in front of B2B founders, execs and marketers.",
+  "intro": "I reach them three ways: my newsletter, The Draft, every Tuesday, and LinkedIn and Instagram most days. They work at Airwallex, PandaDoc, Ramp, Beehiiv and other fast-growing startups.",
   "byline": "By Francisco Gost",
   "channelsLabel": "Three channels",
   "channels": [
@@ -98,6 +103,6 @@
   "closingText": "I say no to products I wouldn't tell a friend about, so the yes means something.",
   "cta": {
     "label": "Email me about sponsoring",
-    "href": "mailto:fgostscagliarini@gmail.com?subject=Sponsoring%20The%20Draft"
+    "href": "mailto:francisco@rallyup.team?subject=Sponsorship"
   }
 }
