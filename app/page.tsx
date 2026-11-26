@@ -5,7 +5,7 @@ import { LogoMark } from "@/components/Logo";
 import { TiltCard } from "@/components/TiltCard";
 import { LogoTicker } from "@/components/LogoTicker";
 import { ResourceForm } from "@/components/ResourceForm";
-import { getSubscriberCount, listPosts } from "@/lib/beehiiv";
+import { getSubscriberCount } from "@/lib/beehiiv";
 import { getNewsletterPage, getSite } from "@/lib/content";
 
 const site = getSite();
@@ -31,8 +31,7 @@ export const metadata: Metadata = {
  */
 export default async function Page() {
   // Live from beehiiv, refreshed weekly (see getSubscriberCount).
-  const [count, posts] = await Promise.all([getSubscriberCount(), listPosts()]);
-  const latest = posts[0];
+  const count = await getSubscriberCount();
   const [readersBefore, readersAfter] = copy.readersLine.split("{count}");
 
   return (
@@ -67,20 +66,6 @@ export default async function Page() {
 
           <p className="mt-6 font-mono text-xs sm:text-sm">{copy.offer}</p>
 
-          {latest ? (
-            <a
-              href={latest.url}
-              className="group mt-8 inline-flex max-w-full items-center gap-3 border-2 border-ink bg-paper px-3 py-2 text-left font-mono text-xs text-ink shadow-[4px_4px_0_0_var(--color-ink)] transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--color-ink)] sm:text-sm"
-            >
-              <span className="shrink-0 bg-accent px-2 py-0.5 uppercase tracking-[0.15em] text-paper">
-                {copy.latestLabel}
-              </span>
-              <span className="truncate">{latest.title}</span>
-              <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">
-                &rarr;
-              </span>
-            </a>
-          ) : null}
         </div>
       </section>
 

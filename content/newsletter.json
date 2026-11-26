@@ -1,9 +1,9 @@
 {
   "title": "The Draft",
-  "lead": "How top 1% startups crush organic marketing. Sent to your inbox every Tuesday.",
+  "lead": "How top 1% startups crush organic marketing. Every Tuesday.",
   "byline": "Written by Francisco Gost // founder @ the draft ✍️ & partner @ rallyup 📣",
   "submitLabel": "Sign me up",
-  "offer": "Subscribe and get The Viral LinkedIn Launch Playbook that generated +1m impressions",
+  "offer": "Get the LinkedIn launch playbook behind 2M+ tracked impressions in 2026.",
   "readersLine": "Read by {count} founders and teams at",
   "shareCard": {
     "tagline": "How top 1% startups crush organic marketing.",
@@ -74,6 +74,5 @@
     "title": "Welcome to The Draft.",
     "sub": "How top 1% startups crush organic marketing.",
     "skip": "Skip"
-  },
-  "latestLabel": "Latest issue"
+  }
 }

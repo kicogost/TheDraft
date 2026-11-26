@@ -28,14 +28,11 @@ export function CountUp({ value }: { value: number }) {
           setShown(Math.round(value * (1 - Math.pow(1 - t, 3))));
           if (t < 1) frame = requestAnimationFrame(tick);
         };
-        setShown(0);
+        // The count only leaves the real number once a frame actually runs, so
+        // anything that never animates (a crawler, a link preview) keeps it.
         frame = requestAnimationFrame(tick);
       };
-      if (introPlaying) {
-        // Drop to zero while still covered, so the count starts as the page appears.
-        setShown(0);
-        wait = window.setTimeout(run, 3500);
-      }
+      if (introPlaying) wait = window.setTimeout(run, 3500);
       else run();
     });
     observer.observe(el);

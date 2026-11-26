@@ -17,6 +17,11 @@ export function Nav({ name, links, cta }: NavProps) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
+  // The homepage is the signup page: no Subscribe button pointing at itself,
+  // and no Advertise link pulling readers away before they sign up.
+  // Both stay in the footer.
+  const onHome = pathname === "/";
+  const shownLinks = onHome ? links.filter((link) => link.href !== "/advertise") : links;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -46,7 +51,7 @@ export function Nav({ name, links, cta }: NavProps) {
         </Link>
 
         <div className="hidden items-center gap-6 lg:flex">
-          {links.map((link) =>
+          {shownLinks.map((link) =>
             link.children && link.children.length > 0 ? (
               <Dropdown key={link.label} item={link} />
             ) : (
@@ -62,9 +67,11 @@ export function Nav({ name, links, cta }: NavProps) {
               </Link>
             ),
           )}
+          {onHome ? null : (
           <Button href={cta.href} size="md">
             {cta.label}
           </Button>
+          )}
         </div>
 
         <button
@@ -98,7 +105,7 @@ export function Nav({ name, links, cta }: NavProps) {
       {open ? (
         <div id="mobile-nav" className="border-t border-line bg-paper lg:hidden">
           <div className="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-4 sm:px-8">
-            {links.map((link) => (
+            {shownLinks.map((link) => (
               <div key={link.label}>
                 <Link
                   href={link.href}
@@ -117,9 +124,11 @@ export function Nav({ name, links, cta }: NavProps) {
                 ))}
               </div>
             ))}
+            {onHome ? null : (
             <Button href={cta.href} size="md" className="mt-3 w-full">
               {cta.label}
             </Button>
+            )}
           </div>
         </div>
       ) : null}
