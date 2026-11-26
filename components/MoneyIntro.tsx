@@ -8,33 +8,33 @@ type MoneyIntroProps = {
   skip: string;
 };
 
-const LENGTH_MS = 1950;
+const LENGTH_MS = 2950;
 
 // Where each bill lands, relative to the envelope's mouth: x and y offset, end rotation,
 // start delay. Fixed rather than random so the server and the browser render the same thing.
 const BILLS = [
-  { x: "-40vw", y: "-14vh", r: "-38deg", d: "0.66s" },
-  { x: "38vw", y: "-16vh", r: "32deg", d: "0.68s" },
-  { x: "-16vw", y: "-20vh", r: "-14deg", d: "0.70s" },
-  { x: "18vw", y: "-19vh", r: "18deg", d: "0.70s" },
-  { x: "-44vw", y: "22vh", r: "-62deg", d: "0.74s" },
-  { x: "42vw", y: "26vh", r: "58deg", d: "0.74s" },
-  { x: "-2vw", y: "-21vh", r: "6deg", d: "0.76s" },
-  { x: "-30vw", y: "48vh", r: "-24deg", d: "0.78s" },
-  { x: "30vw", y: "52vh", r: "26deg", d: "0.80s" },
-  { x: "-24vw", y: "8vh", r: "40deg", d: "0.82s" },
-  { x: "26vw", y: "6vh", r: "-44deg", d: "0.84s" },
-  { x: "-10vw", y: "58vh", r: "-70deg", d: "0.86s" },
-  { x: "12vw", y: "62vh", r: "72deg", d: "0.88s" },
-  { x: "46vw", y: "-4vh", r: "12deg", d: "0.90s" },
-  { x: "-46vw", y: "60vh", r: "-12deg", d: "0.92s" },
-  { x: "44vw", y: "64vh", r: "20deg", d: "0.94s" },
+  { x: "-40vw", y: "-14vh", r: "-38deg", d: "0.95s" },
+  { x: "38vw", y: "-16vh", r: "32deg", d: "0.98s" },
+  { x: "-16vw", y: "-20vh", r: "-14deg", d: "1.01s" },
+  { x: "18vw", y: "-19vh", r: "18deg", d: "1.01s" },
+  { x: "-44vw", y: "22vh", r: "-62deg", d: "1.07s" },
+  { x: "42vw", y: "26vh", r: "58deg", d: "1.07s" },
+  { x: "-2vw", y: "-21vh", r: "6deg", d: "1.10s" },
+  { x: "-30vw", y: "48vh", r: "-24deg", d: "1.13s" },
+  { x: "30vw", y: "52vh", r: "26deg", d: "1.16s" },
+  { x: "-24vw", y: "8vh", r: "40deg", d: "1.19s" },
+  { x: "26vw", y: "6vh", r: "-44deg", d: "1.22s" },
+  { x: "-10vw", y: "58vh", r: "-70deg", d: "1.25s" },
+  { x: "12vw", y: "62vh", r: "72deg", d: "1.28s" },
+  { x: "46vw", y: "-4vh", r: "12deg", d: "1.31s" },
+  { x: "-46vw", y: "60vh", r: "-12deg", d: "1.34s" },
+  { x: "44vw", y: "64vh", r: "20deg", d: "1.37s" },
 ];
 
 /**
  * The media kit opening: the logo's envelope drops in, the flap opens and a
- * burst of dollar bills flies out of it before the overlay lifts away. Under
- * two seconds, on every visit to /advertise (unlike the homepage intro, which
+ * burst of dollar bills flies out of it before the overlay lifts away. About
+ * three seconds, on every visit to /advertise (unlike the homepage intro, which
  * plays once per session).
  *
  * Readers who prefer reduced motion never see it: the inline script hides it
