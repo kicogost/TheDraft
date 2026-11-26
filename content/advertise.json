@@ -1,11 +1,11 @@
 {
   "title": "Advertise.",
-  "lead": "Put your brand in front of B2B founders, marketers and execs who care about growing through organic content.",
+  "lead": "Put your brand in front of {count} B2B founders, execs and investors at Airwallex, PandaDoc, Lightbank & many other incredible companies.",
   "statsLabel": "The numbers",
   "stats": [
     {
       "value": "21.3M+",
-      "label": "Impressions generated for B2B founders and execs"
+      "label": "Impressions generated for B2B founders, execs & investors"
     },
     {
       "value": "59%",
@@ -16,7 +16,7 @@
       "label": "Newsletter click rate, last 3 months"
     },
     {
-      "value": "3,000+",
+      "value": "3,250+",
       "label": "LinkedIn followers"
     }
   ],
@@ -36,5 +36,6 @@
   "cta": {
     "label": "Email me about sponsoring",
     "href": "mailto:fgostscagliarini@gmail.com?subject=Sponsoring%20The%20Draft"
-  }
+  },
+  "leadNoCount": "Put your brand in front of B2B founders, execs and investors at Airwallex, PandaDoc, Lightbank & many other incredible companies."
 }

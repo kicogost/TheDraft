@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Button } from "@/components/Button";
 import { LogoTicker } from "@/components/LogoTicker";
 import { Section } from "@/components/Section";
+import { getSubscriberCount } from "@/lib/beehiiv";
 import { getAdvertisePage, getNewsletterPage, getSite } from "@/lib/content";
 
 const site = getSite();
@@ -17,12 +18,16 @@ export const metadata: Metadata = {
  * and placement lives in content/advertise.json, so the page can grow with
  * the list (add a subscriber count, Instagram, prices) without touching code.
  */
-export default function Page() {
+export default async function Page() {
+  // Live from beehiiv, refreshed weekly (see getSubscriberCount).
+  const count = await getSubscriberCount();
+  const lead = count ? copy.lead.replace("{count}", count.toLocaleString("en-US")) : copy.leadNoCount;
+
   return (
     <>
       <Section width="article" space="generous" grid="sm">
         <h1 className="display-1">{copy.title}</h1>
-        <p className="lead mt-6 max-w-xl">{copy.lead}</p>
+        <p className="lead mt-6 max-w-xl">{lead}</p>
         <div className="mt-8">
           <Button href={copy.cta.href} variant="accent" size="lg" arrow>
             {copy.cta.label}
