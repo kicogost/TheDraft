@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Button } from "@/components/Button";
+import { IssueGrid } from "@/components/IssueGrid";
 import { Section } from "@/components/Section";
 import { listPosts } from "@/lib/beehiiv";
 import { getContentPage, getSite } from "@/lib/content";
@@ -39,27 +40,21 @@ export default async function Page() {
       <p className="lead mt-6 max-w-xl">{copy.lead}</p>
 
       {posts.length ? (
-        <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((post) => (
-            <li key={post.url}>
-              <a
-                href={post.url}
-                className="group flex h-full flex-col border-2 border-ink bg-paper transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_var(--color-accent)]"
-              >
-                <span className="flex flex-1 flex-col gap-2 p-6">
-                  <span className="label text-ash">
-                    {DATE.format(new Date(post.publishedAt * 1000))}
-                  </span>
-                  <span className="font-display text-2xl uppercase leading-tight text-ink">
-                    {post.title}
-                  </span>
-                  {post.subtitle ? <span className="text-ink-soft">{post.subtitle}</span> : null}
-                  <span className="label mt-auto pt-2 text-accent-deep">{copy.readLabel} &rarr;</span>
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <IssueGrid
+          issues={posts.map((post, index) => ({
+            url: post.url,
+            title: post.title,
+            subtitle: post.subtitle || undefined,
+            date: DATE.format(new Date(post.publishedAt * 1000)),
+            number: posts.length - index,
+          }))}
+          readLabel={copy.readLabel}
+          searchLabel={copy.searchLabel}
+          searchPlaceholder={copy.searchPlaceholder}
+          surpriseLabel={copy.surpriseLabel}
+          noResults={copy.noResults}
+          stamp={copy.stamp}
+        />
       ) : (
         <p className="mt-14 max-w-xl border-2 border-ink bg-paper p-6 text-ink">{copy.emptyText}</p>
       )}

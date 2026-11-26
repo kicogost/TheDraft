@@ -5,5 +5,10 @@
   "readLabel": "Read it",
   "emptyText": "The first issue is on its way. Subscribe and it lands in your inbox on Tuesday.",
   "ctaLabel": "Get the next one free",
-  "ctaText": "One letter every Tuesday, plus the viral LinkedIn launch playbook when you subscribe."
+  "ctaText": "One letter every Tuesday, plus the viral LinkedIn launch playbook when you subscribe.",
+  "searchLabel": "Search every issue",
+  "searchPlaceholder": "Try \"launch\" or \"LinkedIn\"",
+  "surpriseLabel": "Surprise me",
+  "noResults": "Nothing matches that yet. Try another word.",
+  "stamp": "Issue"
 }
