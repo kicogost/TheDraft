@@ -36,8 +36,12 @@ export default async function Page() {
       <MoneyIntro {...copy.opening} />
       <section className="bg-accent px-5 pt-7 pb-8 text-paper sm:px-8 sm:pt-8 sm:pb-9">
         <div className="mx-auto flex max-w-6xl flex-col gap-3">
-          <p className="font-display text-4xl uppercase leading-none tracking-wide text-ink sm:text-5xl">{copy.kicker}</p>
-          <h1 className="mt-1 max-w-4xl font-display text-[clamp(34px,4.2vw,54px)] uppercase leading-[0.98] text-paper">
+          <p>
+            <span className="inline-block bg-ink px-3 py-1.5 font-display text-xl uppercase leading-none tracking-wide text-paper shadow-[3px_3px_0_0_var(--color-paper)] sm:text-2xl">
+              {copy.kicker}
+            </span>
+          </p>
+          <h1 className="mt-2 max-w-4xl font-display text-[clamp(34px,4.2vw,54px)] uppercase leading-[0.98] text-paper">
             {copy.title}
           </h1>
           <p className="max-w-4xl text-lg leading-relaxed">{copy.intro}</p>
