@@ -17,8 +17,9 @@ const INK = "#241c16", PAPER = "#fdf6ec", ACCENT = "#b4552b";
 const PERIOD = 2, FRAMES = 20;
 
 const CARDS = [
-  { name: "swipe", badge: "1 REFERRAL", title: "THE EXECUTIVE<br>SWIPE FILE", bg: PAPER, fg: INK, badgeBg: ACCENT },
-  { name: "teardown", badge: "5 REFERRALS", title: "YOUR LINKEDIN,<br>TORN DOWN", bg: ACCENT, fg: PAPER, badgeBg: INK },
+  { name: "launch", badge: "1 REFERRAL", title: "THE VIRAL<br>LAUNCH KIT", bg: PAPER, fg: INK, badgeBg: ACCENT },
+  { name: "os-pro", badge: "3 REFERRALS", title: "LINKEDIN OS<br>PRO", bg: INK, fg: PAPER, badgeBg: ACCENT },
+  { name: "call", badge: "6 REFERRALS", title: "A 1:1 CALL<br>WITH ME", bg: ACCENT, fg: PAPER, badgeBg: INK },
 ];
 
 const html = (c) => `<html><head><style>

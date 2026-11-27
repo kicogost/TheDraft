@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   // The download route reads these at runtime. Without this the tracer leaves
   // them out of the serverless bundle and every download 404s in production.
   outputFileTracingIncludes: {
-    "/api/download/[slug]": ["./content/resources/files/*.pdf"],
+    "/api/download/[slug]": ["./content/resources/files/*.pdf", "./content/resources/files/*.zip"],
     // Satori needs the real font files to draw the social cards.
     "/**/opengraph-image": ["./assets/fonts/*.ttf"],
     "/email/issue": ["./assets/fonts/*.ttf"],

@@ -120,6 +120,11 @@ export function getResource(slug: string): Resource | undefined {
   return RESOURCES.find((entry) => entry.slug === slug);
 }
 
+/** The gated file behind a download slug. */
+export function getDeliverable(slug: string): string | undefined {
+  return getResource(slug)?.deliverable;
+}
+
 export function getOtherResources(slug: string): Resource[] {
   return getResources().filter((entry) => entry.slug !== slug);
 }
