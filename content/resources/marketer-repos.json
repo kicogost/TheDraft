@@ -1,0 +1,37 @@
+{
+  "slug": "marketer-repos",
+  "template": "story",
+  "title": "The marketer's GitHub starter pack.",
+  "description": "Ten free GitHub repos for marketers who want to build, from Claude skills that write and review copy to scrapers, automations, video and analytics, with how to start each one.",
+  "kicker": "10 repos · all free · no engineering degree",
+  "formHeader": "Get the starter pack.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the repos",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "You don't need to be an engineer to have a GitHub worth looking at. You need somewhere to start."
+    },
+    {
+      "type": "p",
+      "text": "I'm not an engineer, and I've made over 1,700 contributions on GitHub this year building content systems at RallyUp. These are the repos I'd hand any marketer on day one."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Five Claude Code repos that write, review and plan marketing work",
+        "Five tools for research, automation, video and analytics",
+        "What each one is for, and the first thing to try",
+        "How to set up your own GitHub so it works as a portfolio"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/marketer-repos?k=5a2f4cb153eb51699270ac5ee3832307",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-marketers-github-starter-pack.pdf"
+}

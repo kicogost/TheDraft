@@ -1,0 +1,36 @@
+{
+  "slug": "free-tools",
+  "template": "story",
+  "title": "The free founder stack.",
+  "description": "Five free tools I use every week to run calls, leads, video updates, a newsletter and my errands, plus three extras, with exactly what the free plan gets you.",
+  "kicker": "5 tools · 3 extras · $0",
+  "formHeader": "Get the free founder stack.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the stack",
+  "disclosure": "You will also get The Draft, one letter a week on how top 1% startups crush organic marketing. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Most founders pay for tools they could be running for free for months."
+    },
+    {
+      "type": "p",
+      "text": "These are the free tools I actually use to run my week at RallyUp. For each one you get what it does, what the free plan really includes, and the first thing to set up."
+    },
+    {
+      "type": "list",
+      "items": [
+        "The five tools from the video, with the free plan limits spelled out",
+        "Three extras I use that didn't make the cut",
+        "The first thing to set up in each, in under ten minutes"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/free-tools?k=6a68e690683d7436b0714f8e0822aa9b",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-free-founder-stack.pdf"
+}

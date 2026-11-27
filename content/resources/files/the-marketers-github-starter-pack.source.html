@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The marketer's GitHub starter pack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#fdf6ec;--dim:#f4e9d9;--ink:#241c16;--soft:#4a4239;--ash:#6f6559;--line:#241c1617;--accent:#b4552b;--deep:#9e441d}
+  *{box-sizing:border-box}
+  @page{size:A4;margin:15mm 0;background:#fdf6ec}
+  html{background:var(--paper)}
+  body{margin:0;padding:0 16mm;background:var(--paper);color:var(--soft);font:400 10.5pt/1.6 Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h1,h2{color:var(--ink);font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;margin:0;text-transform:uppercase;letter-spacing:.005em}
+  h3{color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:700;margin:0}
+  h1{font-size:40pt;line-height:.98}
+  h2{font-size:21pt;line-height:1;margin:0 0 7pt}
+  p{margin:0 0 7pt}
+  .label{color:var(--ash);font-family:"JetBrains Mono",monospace;font-size:7.5pt;letter-spacing:.2em;text-transform:uppercase}
+  .cover{border-bottom:2px solid var(--ink);padding-bottom:14pt;margin-bottom:18pt}
+  .lead{font-size:12.5pt;line-height:1.5;color:var(--ink);margin:10pt 0 0;max-width:34em}
+  .sec{margin-top:20pt}
+  .honest{border:2px solid var(--ink);background:#fff;padding:12pt 14pt;margin-top:12pt}
+  .foot{margin-top:24pt;border-top:2px solid var(--ink);padding-top:10pt;font-size:8.5pt;color:var(--ash);display:flex;justify-content:space-between;gap:12pt}
+  .play{border-top:1px solid var(--line);padding-top:10pt;margin-top:12pt}
+  .play .idx{font-family:"JetBrains Mono",monospace;font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin:0}
+  .play h3{margin:3pt 0 5pt;font-size:13pt}
+  .play h3 .stars{font-family:"JetBrains Mono",monospace;font-size:7.5pt;font-weight:600;color:var(--paper);background:var(--ink);padding:2pt 5pt;margin-left:6pt;vertical-align:2pt;letter-spacing:.06em}
+  .steal{border-left:3px solid var(--ink);padding:6pt 12pt;margin-top:6pt;font-size:9.5pt}
+  .steal b{color:var(--ink)}
+  .why{background:var(--dim);border-left:3px solid var(--accent);padding:8pt 12pt;margin-top:8pt;font-size:9.5pt}
+  .why b{color:var(--ink)}
+  .play,.steal,.why{break-inside:avoid}
+  h2,h3,.idx{break-after:avoid}
+  a.go{display:block;margin-top:5pt;font-family:"JetBrains Mono",monospace;font-size:8pt;color:var(--deep);font-weight:600;text-decoration:underline;word-break:break-all}
+  ol{margin:0 0 7pt;padding-left:16pt}
+  li{margin:0 0 4pt}
+  code{font-family:"JetBrains Mono",monospace;font-size:8.5pt;background:var(--dim);padding:1pt 4pt}
+</style></head><body>
+<div class="cover">
+  <p class="label">10 repos &middot; all free &middot; no engineering degree</p>
+  <h1>The marketer's GitHub starter pack</h1>
+  <p class="lead">Ten free repos for marketers who want to build things, not just brief them, with what each one is for and the first thing to try.</p>
+</div>
+
+<div class="sec">
+  <h2>What this is</h2>
+  <p>I create content for startups. I'm not an engineer, and since February I've made over 1,700 contributions on GitHub building the systems behind 21.3M+ impressions for the founders we write for at RallyUp. Client proposals, onboarding pages and my LinkedIn system all live there.</p>
+  <p>Most of that started with someone else's repo. These are the ten I'd hand any marketer on day one.</p>
+  <div class="honest">
+    <p style="margin:0"><b>How to use a repo without coding.</b> Install Claude Code, open a terminal and type <code>git clone</code> followed by the repo link. Then run <code>claude</code> inside the folder and ask it to explain the repo and set it up with you. That's how I learned. Star counts were checked on 27 November 2026.</p>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>Part 1: Claude Code repos</h2>
+  <p>These make Claude better at marketing work. Start here.</p>
+
+  <div class="play">
+    <p class="idx">01 &middot; Every marketing task</p>
+    <h3>Marketing skills <span class="stars">63K stars</span></h3>
+    <p>A library of Claude skills for CRO, copywriting, SEO, analytics and growth. Each skill is a written playbook Claude follows when you ask for that kind of work.</p>
+    <div class="steal"><b>Try first:</b> install it, then ask Claude to audit your homepage for conversion. Compare the answer with what you get without the skill.</div>
+    <a class="go" href="https://github.com/coreyhaines31/marketingskills">github.com/coreyhaines31/marketingskills</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">02 &middot; The official ones</p>
+    <h3>Anthropic skills <span class="stars">201K stars</span></h3>
+    <p>Anthropic's own skills repo, with skills for brand guidelines, Word, PowerPoint and PDF files, plus a skill that helps you write new skills.</p>
+    <div class="steal"><b>Try first:</b> use the skill creator to turn your brand voice doc into a skill, so every draft starts on brand.</div>
+    <a class="go" href="https://github.com/anthropics/skills">github.com/anthropics/skills</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">03 &middot; Short-form video</p>
+    <h3>Content principles <span class="stars">456 stars</span></h3>
+    <p>One skill that teaches Claude how a viewer's mind works: curiosity loops, specificity, and whether line one sells line two. I run every reel script through it, including the one that sent you here.</p>
+    <div class="steal"><b>Try first:</b> paste your last script in and ask Claude to audit it with the content principles skill.</div>
+    <a class="go" href="https://github.com/aiwithremy/content-principles">github.com/aiwithremy/content-principles</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">04 &middot; LinkedIn</p>
+    <h3>Founder LinkedIn OS <span class="stars">mine</span></h3>
+    <p>The repo I built. It reads your website, interviews you, learns how you talk, and writes your strategy and your first 20 post ideas. Then it plans your month and reviews every draft before you post.</p>
+    <div class="steal"><b>Try first:</b> clone it, run <code>claude</code> and type <code>start</code>. The interview takes about 15 minutes.</div>
+    <a class="go" href="https://github.com/francisco676/founder-linkedin-os">github.com/francisco676/founder-linkedin-os</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">05 &middot; The directory</p>
+    <h3>Awesome Claude Code <span class="stars">59K stars</span></h3>
+    <p>A hand-picked list of skills, commands, workflows and tools for Claude Code. When you want to know whether someone already built the thing you need, look here first.</p>
+    <a class="go" href="https://github.com/hesreallyhim/awesome-claude-code">github.com/hesreallyhim/awesome-claude-code</a>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>Part 2: Tools to build with</h2>
+  <p>Once Claude can do the writing, these let you research, automate, make video and measure it.</p>
+
+  <div class="play">
+    <p class="idx">06 &middot; Research</p>
+    <h3>Firecrawl <span class="stars">212K stars</span></h3>
+    <p>Turns any website into clean text an AI can read. Point it at a competitor's site, blog or pricing page and get it all back in one file.</p>
+    <div class="steal"><b>Try first:</b> scrape your three biggest competitors' homepages and ask Claude what they all claim that you could say better.</div>
+    <a class="go" href="https://github.com/firecrawl/firecrawl">github.com/firecrawl/firecrawl</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">07 &middot; Doing things in a browser</p>
+    <h3>Browser Use <span class="stars">122K stars</span></h3>
+    <p>Lets an AI agent click around websites for you: fill in forms, collect lists, check pages. Useful for the repetitive research nobody wants to do by hand.</p>
+    <a class="go" href="https://github.com/browser-use/browser-use">github.com/browser-use/browser-use</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">08 &middot; Automation</p>
+    <h3>n8n <span class="stars">212K stars</span></h3>
+    <p>Drag-and-drop automations with AI built in, like Zapier but free to run yourself. New lead in a form, enrich it, post it in Slack, add it to your CRM.</p>
+    <div class="steal"><b>Try first:</b> build one workflow that saves you ten minutes a day, then put it in your GitHub as proof.</div>
+    <a class="go" href="https://github.com/n8n-io/n8n">github.com/n8n-io/n8n</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">09 &middot; Video</p>
+    <h3>Remotion <span class="stars">76K stars</span></h3>
+    <p>Make videos with code, so Claude can build them for you: animated stats, product demos, a hundred personalised versions of one video. Free for individuals and small teams; bigger companies need a licence.</p>
+    <a class="go" href="https://github.com/remotion-dev/remotion">github.com/remotion-dev/remotion</a>
+  </div>
+
+  <div class="play">
+    <p class="idx">10 &middot; Analytics</p>
+    <h3>Umami <span class="stars">40K stars</span></h3>
+    <p>Simple, privacy-first website analytics you can run yourself. Visitors, sources and campaigns on one screen, without the Google Analytics maze.</p>
+    <a class="go" href="https://github.com/umami-software/umami">github.com/umami-software/umami</a>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>Make your own GitHub a portfolio</h2>
+  <ol>
+    <li>Create a profile README: a repo with the same name as your username. Say what you build and for whom, with one number.</li>
+    <li>Pin your six best repos to the top of your profile.</li>
+    <li>Give every repo a README that starts with the result: what it does and what it got you.</li>
+    <li>Commit a little most days. The green squares are the first thing people notice.</li>
+    <li>Keep client work private, and make a public version with fake data when you want to show it off.</li>
+  </ol>
+  <div class="why"><b>Why it matters:</b> a screenshot of a campaign is a claim. A repo someone can open and run is proof.</div>
+</div>
+
+<div class="foot">
+  <span><b>Francisco Gost</b> writes The Draft, a weekly letter on how top 1% startups crush organic marketing, at franciscogost.com</span>
+  <span>Partner at RallyUp. 21.3M+ impressions generated for B2B founders and execs.</span>
+</div>
+</body></html>
