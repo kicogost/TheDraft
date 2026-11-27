@@ -8,7 +8,7 @@
   "title": "Get your product in front of B2B founders, execs and marketers.",
   "intro": "I reach them three ways: my newsletter, The Draft, every Tuesday, and LinkedIn and Instagram most days. They work at Airwallex, PandaDoc, Ramp, Beehiiv and other fast-growing startups.",
   "byline": "By Francisco Gost",
-  "channelsLabel": "Three channels",
+  "channelsLabel": "Channels, metrics & $$$",
   "channels": [
     {
       "kicker": "Newsletter · every Tuesday",
@@ -27,7 +27,7 @@
         }
       ],
       "slot": "Main sponsor",
-      "slotText": "The only sponsor in that issue, placed near the top and written by me.",
+      "slotText": "A natural product placement near the top of the issue, written by me or with you.",
       "price": "$500",
       "per": "per issue"
     },
@@ -47,7 +47,7 @@
         }
       ],
       "slot": "Dedicated post",
-      "slotText": "A whole post about your product, the way I'd explain it to a founder over coffee.",
+      "slotText": "A whole post about your product, written by me or with you.",
       "price": "$500",
       "per": "per post"
     },
@@ -66,41 +66,44 @@
           "label": "Saves on that one reel"
         }
       ],
-      "slot": "Reel mention",
-      "slotText": "Your product shown inside one of my reels, with your link in the caption.",
+      "slot": "Dedicated reel",
+      "slotText": "A whole reel about your product, scripted by me or with you. Your CTA and a UTM link go in the caption, so you can track visits and sign-ups.",
       "price": "$1,500",
       "per": "per reel"
     }
   ],
   "bundle": {
     "kicker": "The full stack",
-    "title": "All three, in the same week",
-    "text": "Send me one brief and your launch shows up in the newsletter, on LinkedIn and in a reel, all in the same week.",
+    "title": "All three, same week",
+    "text": "Your product in the newsletter, a LinkedIn post and a reel, all in the same week. One launch, three channels, maximum reach.",
     "price": "$2,000",
-    "save": "save $500"
+    "save": "save $500",
+    "items": [
+      "Newsletter",
+      "LinkedIn post",
+      "Reel"
+    ]
   },
-  "stepsLabel": "How it works",
+  "stepsLabel": "How it works · 24 to 48 hour turnaround",
   "steps": [
     {
       "title": "Pick a slot",
       "text": "Email me and I'll send the next open dates."
     },
     {
-      "title": "I write it",
-      "text": "In my own voice, with the reason I'd use it. You see it before it goes out."
+      "title": "Write the ad",
+      "text": "Send a brief. I write it, or we write it together."
     },
     {
-      "title": "It goes live",
-      "text": "Tuesday for the newsletter, any weekday for LinkedIn and Instagram."
+      "title": "Approve and go live",
+      "text": "You approve the final version, then it goes out."
     },
     {
-      "title": "You get the numbers",
-      "text": "Opens, clicks, impressions and views, seven days after."
+      "title": "Get the numbers",
+      "text": "Opens, clicks, impressions and views, seven days later."
     }
   ],
   "logosLabel": "Brands I've worked with",
-  "closingTitle": "One sponsor per issue, booked in the order you ask.",
-  "closingText": "I say no to products I wouldn't tell a friend about, so the yes means something.",
   "cta": {
     "label": "Email me about sponsoring",
     "href": "mailto:francisco@rallyup.team?subject=Sponsorship"

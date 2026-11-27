@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Button } from "@/components/Button";
-import { LogoMark } from "@/components/Logo";
 import { LogoTicker } from "@/components/LogoTicker";
 import { MoneyIntro } from "@/components/MoneyIntro";
 import { getSubscriberCount } from "@/lib/beehiiv";
@@ -35,15 +34,10 @@ export default async function Page() {
   return (
     <>
       <MoneyIntro {...copy.opening} />
-      <section className="bg-accent px-5 pt-8 pb-9 text-paper sm:px-8 sm:pt-10 sm:pb-10">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4">
-          <p className="flex items-center gap-3">
-            <span className="grid h-11 w-11 shrink-0 place-items-center bg-paper text-accent">
-              <LogoMark className="w-6" />
-            </span>
-            <span className="font-display text-2xl uppercase tracking-wide">{copy.kicker}</span>
-          </p>
-          <h1 className="mt-2 max-w-4xl font-display text-[clamp(34px,4.2vw,54px)] uppercase leading-[0.98] text-paper">
+      <section className="bg-accent px-5 pt-7 pb-8 text-paper sm:px-8 sm:pt-8 sm:pb-9">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3">
+          <p className="font-display text-4xl uppercase leading-none tracking-wide sm:text-5xl">{copy.kicker}</p>
+          <h1 className="mt-1 max-w-4xl font-display text-[clamp(34px,4.2vw,54px)] uppercase leading-[0.98] text-paper">
             {copy.title}
           </h1>
           <p className="max-w-4xl text-lg leading-relaxed">{copy.intro}</p>
@@ -56,14 +50,14 @@ export default async function Page() {
         </div>
       </section>
 
-      <section className="px-5 pt-8 pb-6 sm:px-8 sm:pt-10">
+      <section className="px-5 pt-6 pb-6 sm:px-8 sm:pt-7">
         <div className="mx-auto max-w-6xl">
           <p className="label text-ash">{copy.channelsLabel}</p>
-          <ul className="mt-6 grid gap-6 md:grid-cols-3">
+          <ul className="mt-4 grid gap-6 md:grid-cols-3 md:grid-rows-[auto_auto_1fr_auto] md:gap-y-0">
             {channels.map((channel) => (
               <li
                 key={channel.name}
-                className="flex flex-col border-2 border-ink bg-paper shadow-[6px_6px_0_0_var(--color-ink)]"
+                className="flex flex-col border-2 border-ink bg-paper shadow-[6px_6px_0_0_var(--color-ink)] md:row-span-4 md:grid md:grid-rows-subgrid"
               >
                 <div className="border-b-2 border-ink bg-paper-dim px-6 pt-5 pb-4">
                   <p className="label text-ash">{channel.kicker}</p>
@@ -81,13 +75,13 @@ export default async function Page() {
                 </div>
                 <dl className="grid grid-cols-2 gap-3 px-6 pb-5">
                   {channel.stats.map((stat) => (
-                    <div key={stat.label} className="flex flex-col-reverse border-t border-line pt-3">
+                    <div key={stat.label} className="flex flex-col-reverse justify-end border-t border-line pt-3">
                       <dt className="text-sm leading-snug text-ash">{stat.label}</dt>
                       <dd className="font-mono text-lg font-semibold text-ink">{stat.value}</dd>
                     </div>
                   ))}
                 </dl>
-                <div className="mt-auto flex flex-col gap-1 border-t-2 border-ink px-6 pt-4 pb-5">
+                <div className="flex flex-col gap-1 border-t-2 border-ink px-6 pt-4 pb-5">
                   <p className="font-semibold text-ink">{channel.slot}</p>
                   <p className="text-sm">{channel.slotText}</p>
                 </div>
@@ -98,17 +92,31 @@ export default async function Page() {
       </section>
 
       <section className="px-5 py-10 sm:px-8">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 bg-ink px-7 py-8 text-paper sm:px-9">
+        <a
+          href={copy.cta.href}
+          className="stack-box group mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 bg-ink px-7 py-8 text-paper sm:px-9"
+        >
           <div className="flex max-w-2xl flex-[1_1_420px] flex-col gap-1">
             <p className="label text-paper-dim">{copy.bundle.kicker}</p>
             <p className="font-display text-3xl uppercase leading-tight sm:text-4xl">{copy.bundle.title}</p>
             <p className="text-paper-dim">{copy.bundle.text}</p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {copy.bundle.items.map((item, index) => (
+                <li
+                  key={item}
+                  className="stack-chip border-2 border-paper px-3 py-1 font-mono text-xs uppercase tracking-[0.15em]"
+                  style={{ animationDelay: `${index * 0.18}s` }}
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
           </div>
-          <p className="font-display text-5xl leading-none sm:text-6xl">
+          <p className="stack-price font-display text-5xl leading-none sm:text-6xl">
             {copy.bundle.price}
             <span className="ml-2 font-sans text-base text-paper-dim">{copy.bundle.save}</span>
           </p>
-        </div>
+        </a>
       </section>
 
       <section className="px-5 pt-8 pb-16 sm:px-8 sm:pb-20">
@@ -130,20 +138,6 @@ export default async function Page() {
         <p className="px-5 font-mono text-base font-medium sm:px-8 sm:text-lg">{copy.logosLabel}</p>
         <div className="mt-10 sm:mt-12">
           <LogoTicker logos={getNewsletterPage().logos} />
-        </div>
-      </section>
-
-      <section className="bg-accent px-5 py-14 sm:px-8 sm:py-16">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6">
-          <div className="flex-[1_1_420px]">
-            <p className="font-display text-[clamp(30px,4vw,44px)] uppercase leading-none text-paper">
-              {copy.closingTitle}
-            </p>
-            <p className="mt-3 text-paper">{copy.closingText}</p>
-          </div>
-          <Button href={copy.cta.href} variant="primary" size="lg" arrow>
-            {copy.cta.label}
-          </Button>
         </div>
       </section>
     </>

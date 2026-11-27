@@ -429,6 +429,59 @@
     }
   }
 
+  /* Media kit "full stack" box: the three channel chips hop in turn, on a
+     loop. Hover lifts the box onto an accent shadow and tilts the price. */
+  .stack-box {
+    box-shadow: 0 0 0 0 var(--color-accent);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .stack-box:hover,
+  .stack-box:focus-visible {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 0 var(--color-accent);
+  }
+
+  .stack-chip {
+    animation: stack-hop 2.4s ease-in-out infinite;
+  }
+
+  .stack-box:hover .stack-chip {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  .stack-price {
+    transition: transform 0.2s ease;
+  }
+
+  .stack-box:hover .stack-price {
+    transform: rotate(-4deg) scale(1.06);
+  }
+
+  @keyframes stack-hop {
+    0%,
+    30%,
+    100% {
+      transform: translateY(0);
+    }
+    12% {
+      transform: translateY(-8px);
+    }
+    20% {
+      transform: translateY(0);
+    }
+    25% {
+      transform: translateY(-3px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .stack-chip {
+      animation: none;
+    }
+  }
+
   /* Postmark on content cards: rotates in on hover. */
   .postmark {
     transform: rotate(-12deg) scale(0.9);
