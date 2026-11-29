@@ -22,7 +22,7 @@ The links are the permanent download links, the same ones the welcome emails use
 | The startup job list, part 2 | `HIRED` | `the startup job list, part 2` | `https://franciscogost.com/api/download/startup-jobs-2?k=9a089e2c1aa2d470974d2ee8d7d85c5b` | Part 2 of the 21 Nov jobs reel | Live. Not `JOBS`: that keyword already sends part 1 on any post |
 | The founder LinkedIn OS (free Claude Code repo) | `REPO` | `the founder LinkedIn OS` | `https://github.com/francisco676/founder-linkedin-os` | GitHub series, reel 2 | Live. A public GitHub link, not a signed PDF |
 | The free founder stack | `TOOLS` | `the free founder stack` | `https://franciscogost.com/api/download/free-tools?k=6a68e690683d7436b0714f8e0822aa9b` | Batch 3, script 1 (5 free tools) | Live |
-| The founder LinkedIn OS (free Claude Code repo) | `SKILL` | `the founder LinkedIn OS` | `https://github.com/francisco676/founder-linkedin-os` | Batch 3, script 4 (same repo as `REPO`, new keyword) | Live |
+| The founder LinkedIn OS (free Claude Code repo) | `SKILL` | `the founder LinkedIn OS` | `https://github.com/francisco676/founder-linkedin-os` | Batch 3, script 4 (same repo as `REPO`, new keyword) | Live. Shares one launcher with `REPO` (both keywords in the trigger) |
 | The marketer's GitHub starter pack | `GITHUB` | `the marketer's GitHub starter pack` | `https://franciscogost.com/api/download/marketer-repos?k=5a2f4cb153eb51699270ac5ee3832307` | Batch 3, script 5 | Live |
 
 Scripts with no keyword get no launcher: batch 1 scripts 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov), and batch 2 script 5 (intro video, CTA is follow).
