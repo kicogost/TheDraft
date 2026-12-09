@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The 2027 reset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#fdf6ec;--dim:#f4e9d9;--ink:#241c16;--soft:#4a4239;--ash:#6f6559;--line:#241c1617;--accent:#b4552b;--deep:#9e441d}
+  *{box-sizing:border-box}
+  @page{size:A4;margin:15mm 0;background:#fdf6ec}
+  html{background:var(--paper)}
+  body{margin:0;padding:0 16mm;background:var(--paper);color:var(--soft);font:400 10.5pt/1.6 Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h1,h2{color:var(--ink);font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;margin:0;text-transform:uppercase;letter-spacing:.005em}
+  h3{color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:700;margin:12pt 0 5pt;font-size:12.5pt}
+  h1{font-size:44pt;line-height:.96}
+  h2{font-size:21pt;line-height:1;margin:0 0 7pt}
+  p{margin:0 0 7pt}
+  .label{color:var(--ash);font-family:"JetBrains Mono",monospace;font-size:7.5pt;letter-spacing:.2em;text-transform:uppercase}
+  .cover{border-bottom:2px solid var(--ink);padding-bottom:14pt;margin-bottom:18pt}
+  .lead{font-size:12.5pt;line-height:1.5;color:var(--ink);margin:10pt 0 0;max-width:34em}
+  .sec{margin-top:22pt}
+  .honest{border:2px solid var(--ink);background:#fff;padding:12pt 14pt;margin-top:12pt;break-inside:avoid}
+  .foot{margin-top:24pt;border-top:2px solid var(--ink);padding-top:10pt;font-size:8.5pt;color:var(--ash);display:flex;justify-content:space-between;gap:12pt}
+  .q{border:2px solid var(--ink);background:#fff;padding:9pt 13pt 6pt;margin:8pt 0;break-inside:avoid}
+  .q p.ask{color:var(--ink);font-weight:600;margin:0 0 4pt}
+  .q .hint{font-size:9pt;color:var(--ash);margin:0 0 4pt}
+  .lines{height:52pt;background:repeating-linear-gradient(to bottom,transparent 0,transparent 16.5pt,#241c1626 16.5pt,#241c1626 17.3pt)}
+  .lines.s{height:34pt}
+  .boxes{display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin-top:8pt}
+  .boxes .q{margin:0}
+  .habit{border-top:1px solid var(--line);padding-top:10pt;margin-top:12pt;break-inside:avoid}
+  .habit .idx{font-family:"JetBrains Mono",monospace;font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin:0}
+  .habit h3{margin:3pt 0 5pt;font-size:14pt}
+  .why{background:var(--dim);border-left:3px solid var(--accent);padding:8pt 12pt;margin-top:8pt;font-size:9.5pt;break-inside:avoid}
+  .why b{color:var(--ink)}
+  .steal{border-left:3px solid var(--ink);padding:7pt 12pt;margin-top:7pt;font-size:9.5pt;break-inside:avoid}
+  .steal b{color:var(--ink)}
+  ol,ul{margin:0 0 7pt;padding-left:16pt}
+  li{margin:0 0 3pt}
+  table{border-collapse:collapse;width:100%;font-size:9pt;margin:10pt 0;background:#fff;border:2px solid var(--ink)}
+  th,td{text-align:center;padding:6pt 4pt;border:1px solid #241c1626}
+  th{font-family:"JetBrains Mono",monospace;font-size:7pt;letter-spacing:.1em;text-transform:uppercase;color:var(--ash);background:var(--dim)}
+  td.h{text-align:left;font-weight:600;color:var(--ink);padding-left:8pt;white-space:nowrap}
+  tr{break-inside:avoid}
+  .pagebreak{page-break-before:always;height:0}
+  h2,h3,.idx{break-after:avoid}
+</style></head><body>
+
+<div class="cover">
+  <p class="label">1 hour tonight &middot; 5 habits &middot; 12 months</p>
+  <h1>The 2027 reset</h1>
+  <p class="lead">How to become unrecognizable by the end of 2027: write down the life you're scared of, the one you want, and the five daily habits that get you from one to the other.</p>
+</div>
+
+<div class="sec">
+  <h2>Before you start</h2>
+  <p>At university I was getting wasted most days, I had a long list of ideas I never started, and no plan at all. One morning I realised I didn't want to live like that anymore.</p>
+  <p>What changed things wasn't one big decision. It was getting brutally honest about where I was heading, then doing a few boring things every single day until they added up. This workbook is that process, on paper.</p>
+  <p><b>How to use it:</b> print it or copy it into a notes app. Do parts 1 and 2 tonight, in one sitting, phone in another room. Pick your habits in part 3 and start tomorrow. Then tick the tracker every night for 30 days.</p>
+  <div class="honest"><p style="margin:0"><b>The honest bit.</b> This won't change your life in an hour. It shows you where to point. The next 12 months are on you, and the habits only work if you do them on the days you don't feel like it.</p></div>
+</div>
+
+<div class="sec">
+  <h2>Part 1: Your anti-vision</h2>
+  <p>It's December 2031. Nothing changed: same habits, same people, same excuses. Answer as that version of you, and be specific. The more it stings, the more fuel it gives you.</p>
+  <div class="q"><p class="ask">Where do you wake up, and what does a normal Tuesday look like?</p><div class="lines"></div></div>
+  <div class="q"><p class="ask">Who are you spending most of your time with?</p><div class="lines s"></div></div>
+  <div class="q"><p class="ask">What happened to the ideas you never started?</p><div class="lines s"></div></div>
+  <div class="q"><p class="ask">How do you feel on Sunday night?</p><div class="lines s"></div></div>
+  <div class="q"><p class="ask">The one sentence that scares you most about this life:</p><p class="hint">Write it somewhere you'll see it every morning.</p><div class="lines s"></div></div>
+</div>
+
+<div class="sec">
+  <h2>Part 2: Your 2027</h2>
+  <p>Now flip it. It's December 2027 and it was the best year of your life. Two or three goals per box, no more. Make each one something you could prove: a number, a date, a thing that exists.</p>
+  <div class="boxes">
+    <div class="q"><p class="ask">Work and money</p><p class="hint">e.g. launch the side project, earn your first €1,000 from it</p><div class="lines"></div></div>
+    <div class="q"><p class="ask">Body and health</p><p class="hint">e.g. train 4 times a week, run 10km, sleep by 11pm</p><div class="lines"></div></div>
+    <div class="q"><p class="ask">People</p><p class="hint">e.g. call family every week, meet 12 people a year ahead of you</p><div class="lines"></div></div>
+    <div class="q"><p class="ask">Fun and fulfilment</p><p class="hint">e.g. 3 new countries, learn one hard skill</p><div class="lines"></div></div>
+  </div>
+  <div class="why"><b>Put it on your lock screen.</b> I liked my yearly goals so much I built myself a little app to tick them off. You don't need an app. A screenshot as your wallpaper works.</div>
+</div>
+
+<div class="sec">
+  <h2>Part 3: The five habits</h2>
+  <p>Pick at least one and start it tomorrow. If you're not sure where to begin, start with number one: everything else gets easier when you sleep and train.</p>
+
+  <div class="habit">
+    <p class="idx">Habit 01 &middot; Body</p>
+    <h3>Fix your body first</h3>
+    <ul>
+      <li>Go to bed and wake up at the same time every day, weekends included.</li>
+      <li>Move every day: a workout, a run, a long walk. Something.</li>
+      <li>Eat protein with every meal.</li>
+      <li>Finish your shower cold, even 30 seconds of it.</li>
+    </ul>
+    <div class="steal"><b>Start tomorrow:</b> set one alarm for bed and one for waking up, and don't move them for 30 days.</div>
+  </div>
+
+  <div class="habit">
+    <p class="idx">Habit 02 &middot; Build</p>
+    <h3>Pick one idea and start it this week</h3>
+    <p>Not the best idea, the one you can start fastest. Nobody knows what they're doing at the start: when I joined my current startup, I had no clue either. You figure it out as you go.</p>
+    <ol>
+      <li><b>Day 1:</b> write who it's for and what problem it solves, in one sentence.</li>
+      <li><b>Day 2:</b> message 5 people who have that problem and ask how they deal with it today.</li>
+      <li><b>Day 3 to 5:</b> build the ugliest version that works: a page, a form, a post, a sample.</li>
+      <li><b>Day 6:</b> show it to those 5 people.</li>
+      <li><b>Day 7:</b> ask one of them to pay, sign up or use it. Their answer tells you what to do next.</li>
+    </ol>
+  </div>
+
+  <div class="habit">
+    <p class="idx">Habit 03 &middot; Momentum</p>
+    <h3>Keep a done list</h3>
+    <p>Every night, write down everything you got done that day, however small. A to-do list shows you what's missing. A done list shows you you're moving, and that's what keeps you going on the bad weeks.</p>
+    <div class="steal"><b>Tonight's template:</b> "Today I got done: … / The one thing I'm proud of: … / Tomorrow's first task: …"</div>
+  </div>
+
+  <div class="habit">
+    <p class="idx">Habit 04 &middot; AI</p>
+    <h3>Spend 30 minutes a day building with AI</h3>
+    <p>Start with one boring task you hate doing and get an AI tool to do it for you. For me this has been the highest-return habit of all.</p>
+    <ul>
+      <li>Summarise your emails or notes into a daily to-do list.</li>
+      <li>Turn a voice note into a post, a CV line or a message.</li>
+      <li>Track your spending: paste in a bank export and ask where your money went.</li>
+      <li>Research a company or person before a call in 5 minutes instead of 50.</li>
+    </ul>
+    <div class="steal"><b>Start tomorrow:</b> open Claude or ChatGPT, describe the boring task in plain words, and ask it to do it with you, step by step.</div>
+  </div>
+
+  <div class="habit">
+    <p class="idx">Habit 05 &middot; Fuel</p>
+    <h3>Re-read your anti-vision</h3>
+    <p>Once a week, read part 1 again. Motivation fades in about a week. Fear of that 2031 Tuesday doesn't.</p>
+  </div>
+</div>
+
+<div class="sec" style="break-inside:avoid">
+  <h2>Your 30-day tracker</h2>
+  <p>Tick each day you did it. Don't break the chain twice in a row: miss one day, never miss two.</p>
+  <table>
+    <tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th></tr>
+    <tr><td class="h">Body</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="h">Build</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="h">Done list</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="h">AI, 30 min</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <table>
+    <tr><th></th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th><th>25</th><th>26</th><th>27</th><th>28</th><th>29</th><th>30</th></tr>
+    <tr><td class="h">Body</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="h">Build</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="h">Done list</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="h">AI, 30 min</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="q"><p class="ask">Day 30: what's different?</p><div class="lines"></div></div>
+  <div class="why"><b>Want someone to keep you honest?</b> Send this to the friend who'll check on you. Doing it with one other person beats doing it alone.</div>
+</div>
+
+<div class="foot">
+  <span><b>Francisco Gost</b> writes The Draft, a weekly letter on growth, careers and building something of your own, at franciscogost.com</span>
+  <span>Instagram: @thefranproject</span>
+</div>
+</body></html>

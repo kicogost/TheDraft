@@ -1,0 +1,37 @@
+{
+  "slug": "the-2027-reset",
+  "template": "story",
+  "title": "The 2027 reset.",
+  "description": "A one-hour workbook to become unrecognizable by the end of 2027: your anti-vision, your 2027 goals, five daily habits and a 30-day tracker.",
+  "kicker": "1 hour tonight · 5 habits · 12 months",
+  "formHeader": "Get the 2027 reset.",
+  "formEyebrow": "Get it free, in your inbox",
+  "submitLabel": "Send me the workbook",
+  "disclosure": "You will also get The Draft, one letter a week from me on growth, careers and building something of your own. Leave whenever you like.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Most people know exactly what they'd change. They just never sit down and write it out."
+    },
+    {
+      "type": "p",
+      "text": "At university I was getting wasted most days, with a long list of ideas I never started. What changed things was getting honest about where I was heading, then doing a few boring things every day until they added up. This workbook is that process, on paper."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Your anti-vision: the life you'll have in five years if nothing changes",
+        "Your 2027 in four boxes: work, body, people, fun",
+        "The five daily habits, each with the first step for tomorrow",
+        "A 30-day tracker to tick off every night"
+      ]
+    },
+    {
+      "type": "ask",
+      "text": "Drop your email below and I'll send it over."
+    }
+  ],
+  "resourceUrl": "/api/download/the-2027-reset?k=aee8905812ca23cdea151acbf866334e",
+  "automationId": "",
+  "deliverable": "content/resources/files/the-2027-reset.pdf"
+}

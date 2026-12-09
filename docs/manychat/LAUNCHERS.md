@@ -24,6 +24,7 @@ The links are the permanent download links, the same ones the welcome emails use
 | The free founder stack | `TOOLS` | `the free founder stack` | `https://franciscogost.com/api/download/free-tools?k=6a68e690683d7436b0714f8e0822aa9b` | Batch 3, script 1 (5 free tools) | Live |
 | The founder LinkedIn OS (free Claude Code repo) | `SKILL` | `the founder LinkedIn OS` | `https://github.com/francisco676/founder-linkedin-os` | Batch 3, script 4 (same repo as `REPO`, new keyword) | Live. Shares one launcher with `REPO` (both keywords in the trigger) |
 | The marketer's GitHub starter pack | `GITHUB` | `the marketer's GitHub starter pack` | `https://franciscogost.com/api/download/marketer-repos?k=5a2f4cb153eb51699270ac5ee3832307` | Batch 3, script 5 | Live |
+| The 2027 reset | `2027` | `the 2027 reset` | `https://franciscogost.com/api/download/the-2027-reset?k=aee8905812ca23cdea151acbf866334e` | Batch 4, script 2 (become unrecognizable) | To build |
 
 Scripts with no keyword get no launcher: batch 1 scripts 3 (startup mistakes, 23 Nov), 7 (business movies, 17 Nov) and 8 (founders say vs mean, 26 Nov), and batch 2 script 5 (intro video, CTA is follow).
 
