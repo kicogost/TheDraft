@@ -66,6 +66,7 @@ export function getSocialLinks(): NavItem[] {
     x: "X",
     youtube: "YouTube",
     instagram: "Instagram",
+    tiktok: "TikTok",
   };
 
   return Object.entries(site.social)
